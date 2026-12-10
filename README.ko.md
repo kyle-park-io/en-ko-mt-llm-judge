@@ -4,7 +4,7 @@
 
 en-ko-mt-llm-judge는 영어를 한국어로 옮기는 기계 번역을, LLM이 번역 오류를 매기는 판정(LLM 판정)으로 평가해도 되는지 측정한 연구 두 편입니다. Mantle(이더리움 레이어 2 네트워크) 한국 팀을 위해 지은이가 만들고 운영한 번역 파이프라인의 소셜 글 초안과, 공식 한국어판과 페이지 그림이 있는 웹코믹을 다룹니다. 웹코믹 연구는 번역 방향을 한국어에서 영어로 바꿔서도 다시 측정했습니다.
 
-- [기술 보고서 (PDF, v1.2)](en-ko-mt-llm-judge-technical-report.ko.pdf): 한국어
+- [기술 보고서 (PDF, v1.3)](en-ko-mt-llm-judge-technical-report.ko.pdf): 한국어
 - [결과 보기 페이지](https://kyle-park-io.github.io/en-ko-mt-llm-judge/): 웹코믹 120페이지마다 그림, 엔진 번역, 판정 결과
 - [데이터시트](docs/datasheet.md): 데이터의 출처와 라이선스
 
@@ -114,7 +114,7 @@ chrF와 COMET의 참조는 검수 기록이 있는 41건에서는 사람이 마�
 
 | 경로 | 설명 |
 | --- | --- |
-| `en-ko-mt-llm-judge-technical-report.ko.pdf` | 한국어 기술 보고서 PDF(v1.2) |
+| `en-ko-mt-llm-judge-technical-report.ko.pdf` | 한국어 기술 보고서 PDF(v1.3) |
 | `docs/datasheet.md` | 평가 데이터의 출처, 구성, 수집 과정, 라이선스 |
 | `docs/sources.md` | 보고서의 용어와 표 열 이름마다 원문 낱말과 한국어 표기의 출처 |
 | `docs/figures/` | 결과 그림(SVG) |

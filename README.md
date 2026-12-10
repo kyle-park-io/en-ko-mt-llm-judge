@@ -4,7 +4,7 @@
 
 This repository holds two studies that test whether English-to-Korean machine translation can be evaluated with an LLM judge, an LLM that marks translation errors. They cover Korean drafts of social posts from a translation pipeline that the author built and ran for the Korean team of Mantle (an Ethereum layer-2 network), and webcomic pages that have an official Korean edition and page art. The webcomic study was also measured again with the translation direction reversed, from Korean to English.
 
-- [Technical report (PDF, v1.2)](en-ko-mt-llm-judge-technical-report.ko.pdf): in Korean
+- [Technical report (PDF, v1.3)](en-ko-mt-llm-judge-technical-report.ko.pdf): in Korean
 - [Results viewer](https://kyle-park-io.github.io/en-ko-mt-llm-judge/): figure, engine translations and judge results for each of the 120 webcomic pages
 - [Datasheet](docs/datasheet.md): where the data comes from and its licenses
 
@@ -114,7 +114,7 @@ Source: [`ko-en/summary.md`](studies/comic-image-translation/results/ko-en/summa
 
 | Path | Description |
 | --- | --- |
-| `en-ko-mt-llm-judge-technical-report.ko.pdf` | Korean technical report PDF (v1.2) |
+| `en-ko-mt-llm-judge-technical-report.ko.pdf` | Korean technical report PDF (v1.3) |
 | `docs/datasheet.md` | Where the evaluation data comes from, what it contains, how it was collected and its licenses |
 | `docs/sources.md` | The source term and the reference for its Korean rendering, for each term and table column name in the report (in Korean) |
 | `docs/figures/` | Result figures (SVG) |
