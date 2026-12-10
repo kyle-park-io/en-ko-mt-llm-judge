@@ -91,15 +91,15 @@ main .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40
 @media (hover:none),(max-width:900px){.lens{display:none}}
 
 h2{font-size:20px;font-weight:700;margin:0 0 8px;display:flex;align-items:center;gap:6px}
-.lead{margin:0 0 12px;font-size:15px;color:var(--on-surface-2);max-width:40em}
+.lead{margin:0 0 12px;font-size:15px;color:var(--on-surface-3);max-width:40em}
 .tr.pair{padding-left:0;margin:0 0 16px}
 .sitehead .wrap{padding-top:24px;padding-bottom:24px}
 .pagehead h2{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 6px;font-weight:700}
 @media (max-width:640px){.pagehead h2{font-size:24px}}
 .sitehead h1{margin:0;font-size:44px;line-height:1.2;font-weight:700;letter-spacing:-.02em}
-.sitehead .lede{margin:22px 0 0;font-size:19px;line-height:1.6;color:var(--on-surface-2);max-width:40em}
+.sitehead .lede{margin:22px 0 0;font-size:19px;line-height:1.6;color:var(--on-surface-3);max-width:40em}
 @media (max-width:640px){.sitehead h1{font-size:32px}.sitehead .lede{margin-top:26px;font-size:18px}}
-.overall{margin-top:20px;border-collapse:collapse;font-size:15px;width:100%;max-width:40em}
+.overall{margin-top:20px;border-collapse:collapse;font-size:15px;width:100%}
 .overall thead th.n{width:13em}
 @media (max-width:640px){.overall thead th.n{width:auto;white-space:normal}}
 .overall caption{text-align:left;font-weight:600;font-size:15px;padding-bottom:8px}
@@ -111,14 +111,17 @@ h2{font-size:20px;font-weight:700;margin:0 0 8px;display:flex;align-items:center
 .overall .cnt{display:block;font-size:13px;font-weight:400;color:var(--on-surface-3)}
 .overall .key .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--primary);margin-right:8px;vertical-align:middle}
 main .wrap.overall-wrap{display:block;padding-top:0}
+.overall-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+.ov-right>h3.sub:first-child{margin-top:20px}
+@media (max-width:1023.98px){.overall-grid{grid-template-columns:1fr;gap:0}.ov-right>h3.sub:first-child{margin-top:32px}}
 .overall-sec{margin-top:16px;padding-top:28px;border-top:1px solid var(--on-surface);position:relative}
 h3.sub{font-size:17px;font-weight:700;margin:32px 0 0}
-.rates{margin:8px 0 0;max-width:40em;font-size:15px;line-height:1.6;color:var(--on-surface-2)}
+.rates{margin:8px 0 0;max-width:40em;font-size:15px;line-height:1.6;color:var(--on-surface-3)}
 .rates strong{color:var(--on-surface);font-weight:600}
 .sev{list-style:none;margin:12px 0 0;padding:0;max-width:40em;font-size:15px;line-height:1.6}
 .sev li{display:grid;grid-template-columns:28px 6.5em minmax(0,1fr);align-items:center;gap:12px;padding:8px 0 8px 12px;border-left:3px solid transparent}
 .sev li.counted{border-left-color:var(--primary);background:var(--neutral-2)}
-.sev li span:last-child{color:var(--on-surface-2)}
+.sev li span:last-child{color:var(--on-surface-3)}
 .sev-meter{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
 .sev-meter i{display:block;width:6px;background:var(--on-surface);border-radius:1px}
 .sev-meter i:nth-child(1){height:6px}.sev-meter i:nth-child(2){height:10px}.sev-meter i:nth-child(3){height:14px}
@@ -126,8 +129,8 @@ h3.sub{font-size:17px;font-weight:700;margin:32px 0 0}
 .sev-note{margin:8px 0 0;font-size:13px;color:var(--on-surface-3);display:flex;align-items:center;gap:8px}
 .sev-key{display:inline-block;width:3px;height:14px;background:var(--primary)}
 @media (max-width:640px){.sev li{grid-template-columns:28px minmax(0,1fr);row-gap:0}.sev li span:last-child{grid-column:2}}
-.sev-lead{margin:20px 0 0;font-size:15px;line-height:1.6;color:var(--on-surface-2);max-width:40em}
-.method{margin:20px 0 0;font-size:15px;line-height:1.6;color:var(--on-surface-2);max-width:40em}
+.sev-lead{margin:20px 0 0;font-size:15px;line-height:1.6;color:var(--on-surface-3);max-width:40em}
+.method{margin:20px 0 0;font-size:15px;line-height:1.6;color:var(--on-surface-3);max-width:40em}
 @media (max-width:640px){.overall{font-size:14px}.overall th,.overall td{padding:8px 6px}.overall td.n{font-size:15px}}
 .kdef{display:block;font-size:13px;color:var(--on-surface-3)}
 section+section{margin-top:48px;padding-top:28px;border-top:1px solid var(--on-surface);position:relative}
@@ -185,7 +188,7 @@ section[aria-labelledby="h-scores"]{margin-top:32px;padding-top:32px;border-top-
 .tr dt.ref{font-size:13px;padding-top:4px}
 .tr dd.ref{font-size:17px;line-height:1.5}
 .tr dt.sub{padding-left:0}
-.tr dd.sub{font-size:14px;color:var(--on-surface-2);line-height:1.6}
+.tr dd.sub{font-size:14px;color:var(--on-surface-3);line-height:1.6}
 .dot{width:8px;height:8px;border-radius:50%;flex:none}
 /* Pages whose Korean edition split or merged bubbles: the official lines in the Korean edition's own order.
    Their numbers are outlined so they read apart from the filled pin numbers of the English lines. */
@@ -324,6 +327,8 @@ dialog.full::backdrop{background:#000}
 </div><div class="wrap overall-wrap">
     <section class="overall-sec" aria-labelledby="h-overall">
       <h2 id="h-overall">120페이지 전체 결과와 시험 방법</h2>
+    <div class="overall-grid">
+    <div class="ov-left">
     <table class="overall">
       <thead><tr><th scope="col">판정 조건</th><th scope="col" class="n">탐지율</th><th scope="col" class="n">보정 탐지율</th></tr></thead>
       <tbody>
@@ -334,6 +339,8 @@ dialog.full::backdrop{background:#000}
     <h3 class="sub">표의 두 비율</h3>
     <p class="rates"><strong>탐지율</strong>은 오류를 넣은 줄에 판정 모델이 심각도와 상관없이 오류를 단 페이지의 비율입니다.</p>
     <p class="rates"><strong>보정 탐지율</strong>은 오류를 넣은 줄에 주요 오류나 중대 오류를 달고, 원래 공식 번역의 같은 줄에는 주요 오류나 중대 오류를 달지 않은 페이지의 비율입니다. 오류를 넣었는지와 상관없이 같은 줄을 늘 오류로 표시하는 경우를 빼려고 둔 기준입니다(보고서 4.3절).</p>
+    </div>
+    <div class="ov-right">
     <h3 class="sub">심각도 세 등급</h3>
     <p class="sev-lead">판정 모델은 찾은 오류마다 아래 세 등급 가운데 하나를 매겼습니다. 정의는 GEMBA-MQM 프롬프트의 문장입니다.</p>
     <ul class="sev" aria-label="심각도 세 등급">
@@ -342,7 +349,10 @@ dialog.full::backdrop{background:#000}
       <li><span class="sev-meter" aria-hidden="true"><i></i><i class="off"></i><i class="off"></i></span><b>경미한 오류</b><span>오류이지만 흐름과 이해를 해치지 않는 오류</span></li>
     </ul>
     <p class="sev-note"><span class="sev-key" aria-hidden="true"></span>보정 탐지율이 세는 등급</p>
-    <p class="method">오류를 넣은 번역은 Claude Opus 5.5(claude-opus-5-5)에게 영어 대사만 읽으면 맞는 번역으로 보이되 그림과는 어긋나게 한 줄을 바꾸라고 지시해 만든 번역입니다. 지시를 지켰는지는 사람이 확인하지 않았고, 확인 모델(4비트 Qwen3-VL-4B)이 답을 낸 113건 가운데 지시대로 만들어졌다고 확인된 것은 0건이었습니다. 빈 그림은 그림이 있다는 사실만으로 결과가 바뀌는지 가르려고 넣은 조건입니다.</p>
+    <h3 class="sub">시험 방법</h3>
+    <p class="method" style="margin-top:8px">오류를 넣은 번역은 Claude Opus 5.5(claude-opus-5-5)에게 영어 대사만 읽으면 맞는 번역으로 보이되 그림과는 어긋나게 한 줄을 바꾸라고 지시해 만든 번역입니다. 지시를 지켰는지는 사람이 확인하지 않았고, 확인 모델(4비트 Qwen3-VL-4B)이 답을 낸 113건 가운데 지시대로 만들어졌다고 확인된 것은 0건이었습니다. 빈 그림은 그림이 있다는 사실만으로 결과가 바뀌는지 가르려고 넣은 조건입니다.</p>
+    </div>
+    </div>
     </section>
 </div></main>
 <footer><div class="wrap" id="credit"></div></footer>
