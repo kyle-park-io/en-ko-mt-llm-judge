@@ -169,6 +169,18 @@ These are the external models the studies call or load. One model was fine-tuned
 
 Production drafts before 2026-10-08 used the model set in the operator's Claude Code settings. The commit that pinned the model in the production repository on 2026-10-08 carried that setting over as `claude-opus-5-5[1m]` (the [`[1m]`](https://code.claude.com/docs/en/model-config) suffix selects the 1M-token context window). Whether drafts back to 2026-08-19 used the same setting was not checked.
 
+### Choice at each step
+
+These lines give the option chosen at each step. The candidates, measurements, costs and licenses behind them are in [`model-decisions.md`](model-decisions.md) (in Korean).
+
+- **Speech-bubble reading:** Claude. Qwen3-VL-4B (4-bit) had a similar order-aware CER (0.285 against 0.291) but gave no well-formed answer on 9 pages and was 8 times slower. Florence-2 and PP-OCRv5 were above 0.4.
+- **Translation engine, production social posts:** Claude. opus-mt passed 1.5-2.3% of posts in the three same-day runs, against 65.4-68.4% for the production drafts and 72.2-76.7% for zero-shot Claude. The order of the two Claude translations changed with the judging day, so it was left open.
+- **Translation engine, webcomic:** Claude with the page image, which passed 94.2-96.7% of pages against 75.8-78.3% for text only. The three open models did not reach a usable pass rate.
+- **Added steps:** error estimate and refine was adopted (84.2% against 72.2-76.7%, McNemar *p* 0.002-0.041). The previous-episode name map was cut back, as it differed from text only by 1-6 pages (*p* 0.15-0.77).
+- **Rule-based post-processing:** kept for every engine. It cut the posts breaking channel rules (51 to 14 for the production drafts) but did not raise the judge's pass rate.
+- **Judge model:** `claude-sonnet-5-5`, run three times on the same day and read as a range, and not used to decide whether a single post needs review. It agreed with human grading on 80.0-85.0% of 60 posts.
+- **Image check:** Claude with the page image, as a check shown before human review. The corrected detection rate rose from 22.5% to 45.0% in round 2, with false positives of 20.0-44.2% on the official translation.
+
 ## License and citation
 
 Code is MIT, and results, tables and engine translations are CC-BY-4.0. The WIPO webtoon files are CC-BY-3.0-IGO: `studies/comic-image-translation/cases/wipo/`, and the `wipo-*` files and `translations-wipo/` folders under `studies/comic-image-translation/results/` and `studies/comic-image-translation/results/ko-en/`. `REUSE.toml` gives the SPDX identifier for each path ([REUSE](https://reuse.software/)).

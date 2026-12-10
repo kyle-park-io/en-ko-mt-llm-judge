@@ -3,7 +3,7 @@
 > 상태: 1회차 결과(연구를 2026-12-06에 멈췄습니다)
 > 날짜: 2026-12-06
 > 자료: Pepper&Carrot 영어와 한국어 120페이지(CC BY 4.0, 저작자표시는 9절)
-> 계획: `../PLAN.md`(2026-12-03 승인), 독립 검토: `review-2026-12-06.md`
+> 계획: 이 연구의 계획(2026-12-03 승인), 독립 검토: `review-2026-12-06.md`
 
 결과부터 말하면, 같은 Claude 판정 모델에 만화 페이지 이미지를 함께 보여 주자 그림과 어긋나게 고친 번역에 주요 오류를 다는 비율이 22.5%에서 45.0%로 올랐습니다(120페이지, McNemar 정확 검정 p < 0.0001, 4.1절). 번역 쪽에서는 등장인물 이름 대응표를 함께 준 Claude 번역이 이미지를 넣으면 99.2%, 텍스트만 넣으면 93.3% 합격했습니다(4.2절). 6GB GPU에서 4비트로 실행한 오픈 VLM(Qwen3-VL-4B)은 한 페이지에 항목 7\~8개를 한꺼번에 오류로 표시해, 이미지 효과를 측정할 수 있는 판정자가 되지 못했습니다. 숫자는 영어에서 한국어로 옮긴 페이지 단위 유럽 만화의 측정값이고, 한국어 원작을 다른 언어로 옮기는 웹툰의 값이 아닙니다(5절).
 
@@ -190,14 +190,14 @@ uv run python studies/comic-image-translation/summarize.py
 | 순서 무관 CER, 순서 무관 | order-independent CER | [`summary.md`](summary.md) 실험 C 절의 정의 |
 | 읽지 못한 페이지 | failed pages | [`summary.md`](summary.md) 실험 C 절의 실패 열 |
 | 페이지당 시간 중앙값 | median seconds per page | [`summary.md`](summary.md)의 시간 열 |
-| 호출 수, 걸린 시간 | calls, wall-clock time | `../PLAN.md` 8절 작업량 표 |
-| 개선 조건 | success criteria | `../PLAN.md` 5.1절, writing-guides `document/general/study-plan.md` 3절 |
+| 호출 수, 걸린 시간 | calls, wall-clock time | 이 연구의 계획 8절 작업량 표 |
+| 개선 조건 | success criteria | 이 연구의 계획 5.1절, writing-guides `document/general/study-plan.md` 3절 |
 
 ## 근거
 
 근거: 아래 자료로 작성했습니다.
 
 - 숫자: [`summary.md`](summary.md)(`summarize.py`가 `results/`의 CSV로 만든 요약), [`false-alarms.md`](false-alarms.md), `review-2026-12-06.md`, `../desktop-requests/2026-12-04-desktop-report.md`
-- 설계와 개선 조건: `../PLAN.md` 4절, 5절, 6절
+- 설계와 개선 조건: 이 연구의 계획 4절, 5절, 6절
 - 문서 틀: Malte Ubl, [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/)의 절 차례(맥락과 범위, 목표와 목표가 아닌 것, 설계, 견준 대안)
 - 실험 A의 설계: Kimura, Suzuki, [Text-Only vs. Image-Aware VLM Judges for Manga Translation Evaluation](https://aclanthology.org/2026.wmt-main.20/), WMT 2026

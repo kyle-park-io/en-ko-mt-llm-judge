@@ -1,6 +1,6 @@
 # 같은 날 세 번 판정한 소셜 글 네 행(2026-12-08)
 
-`docs/program/PLAN.md` 9.3절 2번의 결과입니다. 같은 판정(`claude-sonnet-5-5`, GEMBA-MQM 지시문)으로 운영 글 133건의 네 행을 2026-12-08 07:39\~09:05에 세 번씩 매겼습니다. 한 글은 주요 이상이나 중대 오류가 하나도 없을 때 합격입니다. 다시 내는 명령은 `uv run python studies/translation-quality-evaluation/same_day_spread.py`이고, 결과 파일은 `results/<행>-same-r{1,2,3}-grades.claude-sonnet-5-5.csv`입니다. 이 글별 판정 파일은 글마다 운영 원문의 X 글 ID가 들어 있어 공개 묶음에 넣지 않았고, 명령은 그 파일이 있는 비공개 리포지토리에서만 실행됩니다.
+전체 연구 계획 9.3절 2번의 결과입니다. 같은 판정(`claude-sonnet-5-5`, GEMBA-MQM 지시문)으로 운영 글 133건의 네 행을 2026-12-08 07:39\~09:05에 세 번씩 매겼습니다. 한 글은 주요 이상이나 중대 오류가 하나도 없을 때 합격입니다. 다시 내는 명령은 `uv run python studies/translation-quality-evaluation/same_day_spread.py`이고, 결과 파일은 `results/<행>-same-r{1,2,3}-grades.claude-sonnet-5-5.csv`입니다. 이 글별 판정 파일은 글마다 운영 원문의 X 글 ID가 들어 있어 공개 묶음에 넣지 않았고, 명령은 그 파일이 있는 비공개 리포지토리에서만 실행됩니다.
 
 | 행 | 1회 | 2회 | 3회 | 세 번 판정이 같은 글 |
 | --- | --- | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 > 상태: 결과
 > 날짜: 2026-12-07
-> 계획: `PLAN.md` 13.3절, `docs/program/PLAN.md` 3.1절 질문 C1
+> 계획: 이 연구의 계획 13.3절, 전체 연구 계획 3.1절 질문 C1
 > 만든 스크립트: `wipo_pages.py judge`(결과 줄은 `wipo-judge.csv`)
 
 ## 무엇을 측정했는가

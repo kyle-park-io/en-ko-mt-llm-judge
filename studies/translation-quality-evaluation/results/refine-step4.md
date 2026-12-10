@@ -1,6 +1,6 @@
 # 4단계: 오류 추정과 고쳐 쓰기를 더한 결과(2026-12-08)
 
-`PLAN.md` 13.3절을 실행 전에 적은 기준대로 실행한 결과입니다. 제로샷 Claude(`claude-opus-5-5-zeroshot`)의 번역 133건을 다시 만들지 않고, 같은 번역에 오류 추정과 고쳐 쓰기 단계(Translate-Estimate-Refine, Feng 외 2024, [arXiv 2402.16379](https://arxiv.org/abs/2402.16379))를 더했습니다. 두 단계 모두 `claude-opus-5-5`이고, 추정이 오류를 찾지 못한 글은 처음 번역을 그대로 둡니다. 판정은 같은 날 편차를 측정한 판정(`claude-sonnet-5-5`, GEMBA-MQM 지시문)으로 세 번 했습니다.
+이 연구의 계획 13.3절을 실행 전에 적은 기준대로 실행한 결과입니다. 제로샷 Claude(`claude-opus-5-5-zeroshot`)의 번역 133건을 다시 만들지 않고, 같은 번역에 오류 추정과 고쳐 쓰기 단계(Translate-Estimate-Refine, Feng 외 2024, [arXiv 2402.16379](https://arxiv.org/abs/2402.16379))를 더했습니다. 두 단계 모두 `claude-opus-5-5`이고, 추정이 오류를 찾지 못한 글은 처음 번역을 그대로 둡니다. 판정은 같은 날 편차를 측정한 판정(`claude-sonnet-5-5`, GEMBA-MQM 지시문)으로 세 번 했습니다.
 
 ## 통과율
 
@@ -43,7 +43,7 @@
 
 ## 확인하지 못한 것
 
-- 추정, 고쳐 쓰기, 판정이 모두 같은 회사의 모델입니다(`docs/program/PLAN.md` 9.1절 원인 3). 고쳐 쓰기가 사람이 보기에 나아졌는지가 아니라 Claude 판정이 좋아하는 꼴로 옮겨 갔을 수 있습니다. 사람 평가 60건(운영 초안 40건, opus-mt 20건)에는 제로샷 Claude와 고쳐 쓴 행의 번역이 없어, 고쳐 쓰기가 사람이 보기에도 나아졌는지는 측정하지 않았습니다.
+- 추정, 고쳐 쓰기, 판정이 모두 같은 회사의 모델입니다(전체 연구 계획 9.1절 원인 3). 고쳐 쓰기가 사람이 보기에 나아졌는지가 아니라 Claude 판정이 좋아하는 꼴로 옮겨 갔을 수 있습니다. 사람 평가 60건(운영 초안 40건, opus-mt 20건)에는 제로샷 Claude와 고쳐 쓴 행의 번역이 없어, 고쳐 쓰기가 사람이 보기에도 나아졌는지는 측정하지 않았습니다.
 - 운영 초안에 같은 단계를 더한 결과는 측정하지 않았습니다. 운영 지시문을 연구에 쓴 컴퓨터에서 다시 실행할 수 없기 때문입니다(13.3절).
 - 안내 문구 줄 수는 위 글자 패턴으로만 집계했습니다.
 
@@ -51,7 +51,7 @@
 
 근거: 아래 자료로 작성했습니다.
 
-- 기준: `PLAN.md` 13.3절(커밋 46b0a04, 실행 전에 적음), `docs/program/PLAN.md` 9.3절 2번
+- 기준: 이 연구의 계획 13.3절(커밋 46b0a04, 실행 전에 적음), 전체 연구 계획 9.3절 2번
 - 방법: Feng 외, “TEaR: Improving LLM-based Machine Translation with Systematic Self-Refinement”, [arXiv 2402.16379](https://arxiv.org/abs/2402.16379)
 - 번역: [`refine_claude.py`](../refine_claude.py)가 쓴 `.work/translations/claude-opus-5-5-refine.jsonl`
 - 판정: `results/claude-opus-5-5-refine-same-r{1,2,3}-grades.claude-sonnet-5-5.csv`와 `.work/grading/`의 원본 답
