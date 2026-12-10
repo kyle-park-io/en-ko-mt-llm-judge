@@ -106,7 +106,7 @@ uv run python studies/comic-image-translation/summarize.py
 
 ## 용어
 
-| 쓴 낱말 | 원문 낱말 | 출처 |
+| 용어 | 원어 | 출처 |
 | --- | --- | --- |
 | 거짓양성 | false positive(FP) | [Google 머신러닝 단기집중과정 한국어판 「거짓양성」](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ko)(2026-12-06 확인). 2026-12-04에는 보안 분야 원문(Check Point 한국어판)의 '오탐'으로 썼습니다 |
 | 현지화 | localization | [Apple 개발자 한국어판](https://developer.apple.com/kr/localization/), writing-guides 용어집 |

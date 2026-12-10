@@ -169,7 +169,7 @@ uv run python studies/comic-image-translation/summarize.py
 
 보고서에서 고른 용어와 용어의 원문입니다.
 
-| 쓴 낱말 | 원문 낱말 | 출처 |
+| 용어 | 원어 | 출처 |
 | --- | --- | --- |
 | 판정 모델 | LLM judge, image-aware VLM judge | [Kimura, Suzuki, WMT 2026](https://aclanthology.org/2026.wmt-main.20/) |
 | 열화 | degradation | 같은 논문의 열화 75건 설계([링크](https://aclanthology.org/2026.wmt-main.20/)) |
