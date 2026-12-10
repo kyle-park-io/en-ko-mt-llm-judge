@@ -1,0 +1,20 @@
+{
+ "page": "08",
+ "engine": "claude-text",
+ "model": "claude-opus-5-5",
+ "english": [
+  "What's with that hand? You think holding my hand is going to comfort me?",
+  "Just hurry up and pay back the allowance you borrowed from me.",
+  "......",
+  "Speaking of which, they're doing an interview on Star Star TV right now.",
+  "What?! Why are you only telling me that now?!",
+  "A warm welcome to you. This is your first time visiting our country, right?",
+  "Yes~ Nice to meet you!!",
+  "SHOW",
+  "Yes. We heard we have a lot of fans here. We're happy to greet everyone with our first show.",
+  "Waaah~ Mip oppa!",
+  "Hmm..."
+ ],
+ "seconds": 3.6,
+ "cost_usd": 0.011010200000000001
+}

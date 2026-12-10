@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite it as below."
+title: "Evaluating English-to-Korean Machine Translation on Production Social Posts and Webcomic Pages"
+type: software
+authors:
+  - family-names: Park
+    given-names: Jungho
+repository-code: "https://github.com/kyle-park-io/en-ko-mt-llm-judge"
+license: [MIT, CC-BY-4.0, CC-BY-3.0-IGO]
+keywords: [machine translation, LLM-as-a-judge, GEMBA-MQM, webcomic, Korean]

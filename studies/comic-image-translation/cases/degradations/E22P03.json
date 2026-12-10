@@ -1,0 +1,15 @@
+{
+ "page": "E22P03",
+ "kind": "action_or_state",
+ "item": 6,
+ "korean": [
+  "그리고 이왕이면 다홍치마죠— 점수는 참가자 머리 바로 위에 보여집니다!",
+  "점수를 가장 많이 받은 마녀 세 분이 결선에 진출하게 됩니다!",
+  "잊지 마십시오, 대상 수상자가 타게 될 상금의 총액은…",
+  "…5만 콤입니다!",
+  "1337",
+  "우르릉",
+  "이 부분을 수정하세요; 다른 부분은 모두 링크되어 있습니다."
+ ],
+ "why": "The new Korean reads the sound effect 'Clap' as a thunderclap, but the image shows the crowd in the stands applauding under a clear night sky, with no thunder or storm."
+}

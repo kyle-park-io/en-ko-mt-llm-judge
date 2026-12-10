@@ -1,0 +1,20 @@
+{
+ "page": "17",
+ "engine": "claude-text",
+ "model": "claude-opus-5-5",
+ "english": [
+  "Wow~~ This hotel room is bigger than our house...",
+  "Sorry. I was in a rush because of the trial...",
+  "I had to go to court over a lawsuit against an illegal download site~.",
+  "That's really wrong, isn't it? Doing something like that?",
+  "W...well...",
+  "What's wrong?",
+  "Sniffle sniffle",
+  "I'm sorry! I downloaded music from an illegal site too.",
+  "It's okay. But from now on, you'll only use legitimate copies, right?",
+  "Oh!",
+  "Okay"
+ ],
+ "seconds": 4.1,
+ "cost_usd": 0.0115422
+}

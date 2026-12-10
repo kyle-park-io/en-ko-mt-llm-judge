@@ -1,0 +1,22 @@
+{
+ "page": "15",
+ "engine": "claude-text",
+ "model": "claude-opus-5-5",
+ "english": [
+  "Yikes!",
+  "Aah!",
+  "Whoa!",
+  "CRASH",
+  "Ugh, what is this?",
+  "Kids, are you okay?",
+  "Yes~",
+  "Ah! You're...!",
+  "It's Mip!",
+  "H-how did they recognize me?",
+  "Ah... I'm getting dizzy.",
+  "......",
+  "FAINT"
+ ],
+ "seconds": 4.4,
+ "cost_usd": 0.0110782
+}

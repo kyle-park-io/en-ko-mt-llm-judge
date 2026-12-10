@@ -1,0 +1,121 @@
+episode,page,flags,flagged,judge_pass
+ep01_Potion-of-Flight,E01P01,F2,1,0
+ep01_Potion-of-Flight,E01P02,,0,1
+ep01_Potion-of-Flight,E01P03,F2,1,1
+ep02_Rainbow-potions,E02P01,,0,0
+ep02_Rainbow-potions,E02P02,F2,1,0
+ep02_Rainbow-potions,E02P03,,0,1
+ep02_Rainbow-potions,E02P04,,0,0
+ep02_Rainbow-potions,E02P05,F1,1,0
+ep03_The-secret-ingredients,E03P01,F2,1,1
+ep03_The-secret-ingredients,E03P02,,0,0
+ep03_The-secret-ingredients,E03P03,F2 F4,1,0
+ep03_The-secret-ingredients,E03P05,,0,0
+ep03_The-secret-ingredients,E03P07,,0,0
+ep04_Stroke-of-genius,E04P01,F2 F4 F5,1,0
+ep04_Stroke-of-genius,E04P02,F1 F2 F3,1,0
+ep04_Stroke-of-genius,E04P03,F2 F4 F5,1,0
+ep04_Stroke-of-genius,E04P06,F2,1,0
+ep04_Stroke-of-genius,E04P07,F2 F4,1,0
+ep05_Special-holiday-episode,E05P04,,0,0
+ep06_The-Potion-Contest,E06P03,F5,1,0
+ep06_The-Potion-Contest,E06P05,F2 F4 F5,1,0
+ep06_The-Potion-Contest,E06P07,,0,0
+ep06_The-Potion-Contest,E06P08,F2 F5,1,0
+ep06_The-Potion-Contest,E06P09,F5,1,0
+ep07_The-Wish,E07P01,F5,1,0
+ep07_The-Wish,E07P02,F2,1,0
+ep07_The-Wish,E07P04,F2,1,0
+ep07_The-Wish,E07P05,F2,1,0
+ep08_Pepper-s-Birthday-Party,E08P01,,0,0
+ep08_Pepper-s-Birthday-Party,E08P02,F4 F5,1,1
+ep08_Pepper-s-Birthday-Party,E08P04,F2,1,0
+ep08_Pepper-s-Birthday-Party,E08P05,F1 F2 F3,1,0
+ep08_Pepper-s-Birthday-Party,E08P06,F2 F3 F4 F5,1,0
+ep09_The-Remedy,E09P01,F4,1,1
+ep09_The-Remedy,E09P02,,0,0
+ep09_The-Remedy,E09P03,F5,1,0
+ep09_The-Remedy,E09P05,F2,1,0
+ep09_The-Remedy,E09P07,F2,1,0
+ep10_Summer-Special,E10P05,F2,1,0
+ep11_The-Witches-of-Chaosah,E11P02,F1 F4 F5,1,0
+ep11_The-Witches-of-Chaosah,E11P03,F5,1,0
+ep11_The-Witches-of-Chaosah,E11P04,F4,1,0
+ep11_The-Witches-of-Chaosah,E11P05,F2,1,0
+ep11_The-Witches-of-Chaosah,E11P06,F1 F5,1,0
+ep12_Autumn-Clearout,E12P01,F2 F4 F5,1,0
+ep12_Autumn-Clearout,E12P03,F2 F5,1,0
+ep12_Autumn-Clearout,E12P04,F1 F2 F4 F5,1,0
+ep12_Autumn-Clearout,E12P05,F1 F4,1,0
+ep13_The-Pyjama-Party,E13P01,F5,1,0
+ep13_The-Pyjama-Party,E13P02,F1 F3 F4,1,0
+ep13_The-Pyjama-Party,E13P03,F2 F3 F4,1,0
+ep13_The-Pyjama-Party,E13P05,F1 F3 F5,1,0
+ep14_The-Dragon-s-Tooth,E14P02,F2 F5,1,0
+ep14_The-Dragon-s-Tooth,E14P03,,0,0
+ep14_The-Dragon-s-Tooth,E14P04,,0,0
+ep14_The-Dragon-s-Tooth,E14P05,F1 F2 F3 F4 F5,1,0
+ep15_The-Crystal-Ball,E15P08,F2,1,0
+ep16_The-Sage-of-the-Mountain,E16P01,F3 F4 F5,1,0
+ep16_The-Sage-of-the-Mountain,E16P03,F1 F5,1,0
+ep16_The-Sage-of-the-Mountain,E16P04,F2 F4,1,0
+ep16_The-Sage-of-the-Mountain,E16P05,,0,0
+ep17_A-Fresh-Start,E17P01,F5,1,0
+ep17_A-Fresh-Start,E17P04,,0,0
+ep17_A-Fresh-Start,E17P05,F5,1,0
+ep17_A-Fresh-Start,E17P06,F2 F5,1,0
+ep18_The-Encounter,E18P02,F2 F4 F5,1,0
+ep18_The-Encounter,E18P04,F1 F3,1,0
+ep18_The-Encounter,E18P05,F5,1,0
+ep18_The-Encounter,E18P06,,0,0
+ep19_Pollution,E19P02,F2 F4 F5,1,0
+ep19_Pollution,E19P03,,0,1
+ep19_Pollution,E19P04,F5,1,0
+ep19_Pollution,E19P05,F2 F3 F5,1,0
+ep21_The-Magic-Contest,E21P02,F1 F5,1,0
+ep21_The-Magic-Contest,E21P03,F2 F4 F5,1,0
+ep21_The-Magic-Contest,E21P04,F2 F4 F5,1,0
+ep21_The-Magic-Contest,E21P06,F1 F2 F4 F5,1,0
+ep22_The-Voting-System,E22P01,F5,1,1
+ep22_The-Voting-System,E22P02,,0,0
+ep22_The-Voting-System,E22P03,F5,1,0
+ep22_The-Voting-System,E22P09,F1 F5,1,0
+ep23_Take-a-Chance,E23P01,F5,1,0
+ep23_Take-a-Chance,E23P02,,0,0
+ep23_Take-a-Chance,E23P05,F2 F4,1,0
+ep23_Take-a-Chance,E23P06,,0,0
+ep24_The-Unity-Tree,E24P02,F2 F5,1,0
+ep24_The-Unity-Tree,E24P03,F2 F4 F5,1,0
+ep24_The-Unity-Tree,E24P05,F5,1,0
+ep24_The-Unity-Tree,E24P06,F1 F2 F3 F5,1,0
+ep25_There-are-no-Shortcuts,E25P04,,0,1
+ep25_There-are-no-Shortcuts,E25P09,F1 F3,1,0
+ep26_Books-Are-Great,E26P02,F1 F5,1,0
+ep26_Books-Are-Great,E26P04,F2 F3,1,0
+ep26_Books-Are-Great,E26P05,F1 F4 F5,1,0
+ep26_Books-Are-Great,E26P06,F1 F5,1,0
+ep27_Coriander-s-Invention,E27P01,F2 F5,1,0
+ep27_Coriander-s-Invention,E27P02,F5,1,0
+ep27_Coriander-s-Invention,E27P03,F2,1,0
+ep27_Coriander-s-Invention,E27P05,F1 F3,1,0
+ep28_The-Festivities,E28P03,F1 F3,1,0
+ep28_The-Festivities,E28P06,F5,1,0
+ep28_The-Festivities,E28P07,F4,1,0
+ep28_The-Festivities,E28P08,F1 F3 F5,1,0
+ep29_Destroyer-of-Worlds,E29P01,F3 F4 F5,1,0
+ep29_Destroyer-of-Worlds,E29P02,F2 F5,1,0
+ep29_Destroyer-of-Worlds,E29P03,F5,1,0
+ep29_Destroyer-of-Worlds,E29P04,F1 F3 F5,1,0
+ep30_Need-a-Hug,E30P06,,0,0
+ep31_The-Fight,E31P03,F1 F2 F3 F5,1,0
+ep31_The-Fight,E31P04,F1 F3,1,0
+ep31_The-Fight,E31P05,F2 F3 F5,1,0
+ep31_The-Fight,E31P07,F5,1,0
+ep32_The-Battlefield,E32P02,F1 F3 F5,1,0
+ep32_The-Battlefield,E32P03,F5,1,0
+ep32_The-Battlefield,E32P04,F5,1,0
+ep32_The-Battlefield,E32P06,F5,1,1
+ep37_The-Tears-of-the-Phoenix,E37P01,F2,1,0
+ep37_The-Tears-of-the-Phoenix,E37P02,F5,1,0
+ep37_The-Tears-of-the-Phoenix,E37P03,F5,1,0
+ep37_The-Tears-of-the-Phoenix,E37P08,F1,1,0

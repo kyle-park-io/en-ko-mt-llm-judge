@@ -1,0 +1,16 @@
+{
+ "page": "04",
+ "engine": "claude-image",
+ "model": "claude-opus-5-5",
+ "english": [
+  "Star Star is coming to our country next month to do a concert~ At the biggest stadium!!",
+  "Nothing like this is ever",
+  "gonna happen to us again in our lifetime!",
+  "I'll borrow money from everyone I know,",
+  "and even skip school if I have to, but I'm getting a ticket no matter what!",
+  "Tickets are only sold online, and they say they sell out super fast. Let's make a plan and click like crazy the second they go on sale!",
+  "Ah~ It's the biggest dream of my life!"
+ ],
+ "seconds": 6.7,
+ "cost_usd": 0.0290864
+}

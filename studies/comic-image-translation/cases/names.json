@@ -1,0 +1,873 @@
+{
+ "ep01_Potion-of-Flight": [],
+ "ep02_Rainbow-potions": [],
+ "ep03_The-secret-ingredients": [
+  {
+   "en": "Komona City",
+   "ko": "코모나 시"
+  },
+  {
+   "en": "Komona",
+   "ko": "코모나"
+  },
+  {
+   "en": "Ko",
+   "ko": "콤"
+  },
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Komona Potion Challenge",
+   "ko": "코모나 포션 대회"
+  },
+  {
+   "en": "Azarday",
+   "ko": "아자요일"
+  },
+  {
+   "en": "Grand Plaza of Komona",
+   "ko": "코모나 대광장"
+  },
+  {
+   "en": "Phoenix",
+   "ko": "불사조"
+  },
+  {
+   "en": "DragonCow",
+   "ko": "용소"
+  },
+  {
+   "en": "pumpkinstars",
+   "ko": "호박별"
+  }
+ ],
+ "ep04_Stroke-of-genius": [
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Potion of Genius",
+   "ko": "천재의 포션"
+  },
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep05_Special-holiday-episode": [],
+ "ep06_The-Potion-Contest": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Komona",
+   "ko": "코모나"
+  },
+  {
+   "en": "Coriander",
+   "ko": "고수"
+  },
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Shichimi",
+   "ko": "칠미"
+  },
+  {
+   "en": "Technologist's Union",
+   "ko": "기술자 연합"
+  },
+  {
+   "en": "Squirrel's End",
+   "ko": "다람쥐 꼬리"
+  },
+  {
+   "en": "lands of the setting moons",
+   "ko": "달이 지는 땅"
+  },
+  {
+   "en": "Mayor of Komona",
+   "ko": "코모나 시장"
+  },
+  {
+   "en": "The Potion Contest",
+   "ko": "포션 대회"
+  },
+  {
+   "en": "Komona Potion Contest",
+   "ko": "코모나 포션 대회"
+  },
+  {
+   "en": "Potion of Zombification",
+   "ko": "좀비의 포션"
+  },
+  {
+   "en": "Potion of Poshness",
+   "ko": "귀족의 포션"
+  },
+  {
+   "en": "Potion for Giant Monsters",
+   "ko": "거대한 괴물의 포션"
+  },
+  {
+   "en": "Ko",
+   "ko": "콤"
+  }
+ ],
+ "ep07_The-Wish": [
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Fairy Cave",
+   "ko": "요정 동굴"
+  }
+ ],
+ "ep08_Pepper-s-Birthday-Party": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Potion Contest",
+   "ko": "포션 대회"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Incantations for Demons of CHAOSAH Vol .1",
+   "ko": "카오사의 악령 주문서 1권"
+  },
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep09_The-Remedy": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep10_Summer-Special": [
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep11_The-Witches-of-Chaosah": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Cayenne",
+   "ko": "카옌"
+  },
+  {
+   "en": "Squirrel's End",
+   "ko": "다람쥐 꼬리 숲"
+  },
+  {
+   "en": "Cumin",
+   "ko": "커민"
+  },
+  {
+   "en": "Acren",
+   "ko": "아크렌"
+  },
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep12_Autumn-Clearout": [
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Komona",
+   "ko": "코모나"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Gurges Ater",
+   "ko": "구르게스 아테르"
+  },
+  {
+   "en": "Cursus Cancellare Maximus",
+   "ko": "쿠르수스 캉켈라레 막시무스"
+  },
+  {
+   "en": "Lagrange",
+   "ko": "라그랑주"
+  },
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep13_The-Pyjama-Party": [
+  {
+   "en": "Coriander",
+   "ko": "고수"
+  },
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Ah",
+   "ko": "아"
+  },
+  {
+   "en": "Citadels & Phoenixes",
+   "ko": "요새와 피닉스"
+  },
+  {
+   "en": "Princess Coriander",
+   "ko": "고수 공주님"
+  },
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep14_The-Dragon-s-Tooth": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Cayenne",
+   "ko": "카옌"
+  },
+  {
+   "en": "Thyme",
+   "ko": "백리향"
+  },
+  {
+   "en": "Dragon's Tooth",
+   "ko": "용 이빨"
+  },
+  {
+   "en": "Air Dragon",
+   "ko": "기룡"
+  },
+  {
+   "en": "Lightning Dragon",
+   "ko": "전룡"
+  },
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep15_The-Crystal-Ball": [
+  {
+   "en": "David Revoy",
+   "ko": "David Revoy"
+  }
+ ],
+ "ep16_The-Sage-of-the-Mountain": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Witchcraft",
+   "ko": "마술사"
+  },
+  {
+   "en": "Star Street",
+   "ko": "성로"
+  },
+  {
+   "en": "Thyme",
+   "ko": "백리향"
+  },
+  {
+   "en": "The Sage",
+   "ko": "현자"
+  },
+  {
+   "en": "the Sage of the mountain",
+   "ko": "산 속의 현자"
+  }
+ ],
+ "ep17_A-Fresh-Start": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Ah",
+   "ko": "아"
+  },
+  {
+   "en": "Shichimi",
+   "ko": "칠미"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  }
+ ],
+ "ep18_The-Encounter": [
+  {
+   "en": "Hippiah",
+   "ko": "히피아"
+  },
+  {
+   "en": "School of Hippiah Witchcraft",
+   "ko": "히피아 마법학교"
+  },
+  {
+   "en": "Oregano",
+   "ko": "오레가노"
+  },
+  {
+   "en": "Cardamom",
+   "ko": "카르다몬"
+  },
+  {
+   "en": "Cinnamon",
+   "ko": "시나몬"
+  },
+  {
+   "en": "Camomile",
+   "ko": "카밀레"
+  },
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Cayenne",
+   "ko": "카옌"
+  },
+  {
+   "en": "Thyme",
+   "ko": "백리향"
+  },
+  {
+   "en": "Cumin",
+   "ko": "커민"
+  }
+ ],
+ "ep19_Pollution": [
+  {
+   "en": "Hippiah",
+   "ko": "히피아"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Mother Nature",
+   "ko": "대자연"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Cayenne",
+   "ko": "카옌"
+  },
+  {
+   "en": "Thyme",
+   "ko": "백리향"
+  },
+  {
+   "en": "Chaosah Sutra",
+   "ko": "카오사 수트라"
+  },
+  {
+   "en": "Cayenne's Private Journal",
+   "ko": "카옌의 비밀 일지"
+  },
+  {
+   "en": "Miss I-Ruin-All-My-Potions",
+   "ko": "포션 만들 줄 모르는 아가씨"
+  },
+  {
+   "en": "mistress Cayenne",
+   "ko": "카옌 여사님"
+  }
+ ],
+ "ep21_The-Magic-Contest": [
+  {
+   "en": "Komona",
+   "ko": "코모나"
+  },
+  {
+   "en": "Ko",
+   "ko": "콤"
+  },
+  {
+   "en": "Azarday",
+   "ko": "아자요일"
+  },
+  {
+   "en": "Magic Contest",
+   "ko": "마법 경연대회"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "The Komonan",
+   "ko": "코모나 일보"
+  },
+  {
+   "en": "Land of Ah",
+   "ko": "아 지역"
+  },
+  {
+   "en": "Ah",
+   "ko": "아"
+  },
+  {
+   "en": "Hereva",
+   "ko": "헤레바"
+  },
+  {
+   "en": "Mayor of Komona",
+   "ko": "코모나 시장"
+  },
+  {
+   "en": "Zombiah",
+   "ko": "좀비아"
+  },
+  {
+   "en": "Coriander",
+   "ko": "고수"
+  },
+  {
+   "en": "Hippiah",
+   "ko": "히피아"
+  },
+  {
+   "en": "Camomile",
+   "ko": "카밀레"
+  },
+  {
+   "en": "Aquah",
+   "ko": "아쿠아"
+  },
+  {
+   "en": "Spirulina",
+   "ko": "스피룰리나"
+  },
+  {
+   "en": "Shichimi",
+   "ko": "칠미"
+  },
+  {
+   "en": "Magmah",
+   "ko": "마그마"
+  },
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Queen Aiel",
+   "ko": "아일 여왕"
+  },
+  {
+   "en": "Lord Azeirf",
+   "ko": "아제리프 경"
+  }
+ ],
+ "ep22_The-Voting-System": [
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Camomile",
+   "ko": "카밀러"
+  },
+  {
+   "en": "Shichimi",
+   "ko": "칠미"
+  },
+  {
+   "en": "Spirulina",
+   "ko": "스피룰리나"
+  },
+  {
+   "en": "Coriander",
+   "ko": "고수"
+  },
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Truffel",
+   "ko": "송로"
+  },
+  {
+   "en": "Ko",
+   "ko": "콤"
+  }
+ ],
+ "ep23_Take-a-Chance": [
+  {
+   "en": "Komona",
+   "ko": "코모나"
+  },
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Ko",
+   "ko": "콤"
+  },
+  {
+   "en": "Genie of Success",
+   "ko": "성공의 요정"
+  },
+  {
+   "en": "Ms. Pigeon",
+   "ko": "비둘기 양"
+  }
+ ],
+ "ep24_The-Unity-Tree": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Thyme",
+   "ko": "백리향"
+  },
+  {
+   "en": "Cayenne",
+   "ko": "카옌"
+  },
+  {
+   "en": "Cumin",
+   "ko": "커민"
+  },
+  {
+   "en": "Hippiah",
+   "ko": "히피아"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Unity Tree",
+   "ko": "화합의 나무"
+  },
+  {
+   "en": "Witches of Chaos",
+   "ko": "혼란의 마녀"
+  },
+  {
+   "en": "The Three Moons",
+   "ko": "삼월"
+  },
+  {
+   "en": "The KOMONAN",
+   "ko": "코모나 일보"
+  },
+  {
+   "en": "Rea",
+   "ko": "레아"
+  },
+  {
+   "en": "The Chaos",
+   "ko": "혼란"
+  },
+  {
+   "en": "Spells of Destruction",
+   "ko": "파괴의 주문"
+  }
+ ],
+ "ep25_There-are-no-Shortcuts": [],
+ "ep26_Books-Are-Great": [
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Water-Tree",
+   "ko": "물나무"
+  },
+  {
+   "en": "The Guardian",
+   "ko": "수호자"
+  }
+ ],
+ "ep27_Coriander-s-Invention": [
+  {
+   "en": "Qualicity",
+   "ko": "퀄리시티"
+  },
+  {
+   "en": "Coriander",
+   "ko": "고수"
+  },
+  {
+   "en": "Queen Coriander",
+   "ko": "고수 여왕 폐하"
+  },
+  {
+   "en": "Shichimi",
+   "ko": "칠미"
+  },
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "PSYCHOLOGIST-BOT",
+   "ko": "심리학자-로봇"
+  }
+ ],
+ "ep28_The-Festivities": [
+  {
+   "en": "Hereva",
+   "ko": "헤레바"
+  },
+  {
+   "en": "Zombiah",
+   "ko": "좀비아"
+  },
+  {
+   "en": "Coriander",
+   "ko": "고수"
+  },
+  {
+   "en": "Qualicity",
+   "ko": "퀄리시티"
+  },
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Qualicity Daily",
+   "ko": "퀄리시티 데일리"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Hereva Style Gazette",
+   "ko": "헤레바 스타일 가제트"
+  },
+  {
+   "en": "Shichimi",
+   "ko": "칠미"
+  },
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Queen of Qualicity",
+   "ko": "퀄리시티의 여왕"
+  }
+ ],
+ "ep29_Destroyer-of-Worlds": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Saffron",
+   "ko": "사프란"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Coriander",
+   "ko": "고수"
+  }
+ ],
+ "ep30_Need-a-Hug": [],
+ "ep31_The-Fight": [
+  {
+   "en": "Tenebrume",
+   "ko": "테네부룸"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Cayenne",
+   "ko": "카옌"
+  },
+  {
+   "en": "Cumin",
+   "ko": "커민"
+  },
+  {
+   "en": "Thyme",
+   "ko": "백리향"
+  },
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  }
+ ],
+ "ep32_The-Battlefield": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Cayenne",
+   "ko": "카옌"
+  },
+  {
+   "en": "Cumin",
+   "ko": "커민"
+  },
+  {
+   "en": "Thyme",
+   "ko": "백리향"
+  }
+ ],
+ "ep37_The-Tears-of-the-Phoenix": [
+  {
+   "en": "Pepper",
+   "ko": "후추"
+  },
+  {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  {
+   "en": "Torreya",
+   "ko": "비자"
+  },
+  {
+   "en": "Shichimi",
+   "ko": "칠미"
+  },
+  {
+   "en": "Ko",
+   "ko": "콤"
+  },
+  {
+   "en": "Chaosah",
+   "ko": "카오사"
+  },
+  {
+   "en": "Dragon's Rea",
+   "ko": "용의 레아"
+  },
+  {
+   "en": "Phoenix",
+   "ko": "불사조"
+  }
+ ]
+}

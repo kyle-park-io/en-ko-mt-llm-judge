@@ -1,0 +1,45 @@
+[project]
+name = "translation-pipeline"
+version = "0.1.0"
+description = "Translation engines compared per solution class, with MQM-style grading checked against people"
+readme = "README.md"
+# 3.12 is the only version where unbabel-comet 2.2.7 installs from wheels
+# (it needs numpy<2, whose 1.26.4 wheels stop at cp312). Decision 0004.
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.15,<3",
+    "transformers>=4.57,<5",
+    "sentencepiece==0.2.3",
+    "ctranslate2>=4.9,<5",
+    "sacrebleu>=2.6,<3",
+    "unbabel-comet>=2.2.7,<3",
+    "google-genai>=3.6,<4",
+    # torchmetrics 0.10.3 (pinned by unbabel-comet) imports pkg_resources, which setuptools
+    # removed in 82.0.0; setuptools NEWS says such environments "should depend on older versions".
+    "setuptools<82",
+    "bitsandbytes==0.50.2",
+    "paddlepaddle==3.3.1",
+    # transformers needs accelerate for device_map, which the 4-bit Qwen3-VL load uses. 1.16.0 removed
+    # deprecated APIs in a minor release, so the range stays within 1.16 (chosen 2026-12-04).
+    "accelerate>=1.16,<1.17",
+    # Qwen3-VL's processor loads a video processor that needs torchvision. 0.29.2 says it is compatible
+    # with PyTorch 2.14 and later; 0.y.z, so pinned exactly (chosen 2026-12-04).
+    "torchvision==0.29.2",
+    "paddleocr==3.8.0",
+    # LoRA fine-tuning of HyperCLOVAX-SEED 1.5B (work B3). 0.22.0 is the latest release (2026-11-19, PyPI);
+    # its notes target Transformers 5.x for TP and FSDP2 only, and it was checked against 4.57.6 here.
+    # 0.y.z, so pinned exactly (requester chose the recommended version 2026-12-08).
+    "peft==0.22.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=9,<10"]
+
+[tool.uv]
+required-version = "==0.13.12"
+# Skip releases younger than a day (skills docs/VERSION-CHOICE.md criterion 6).
+exclude-newer = "24 hours"

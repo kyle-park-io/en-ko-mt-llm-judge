@@ -1,0 +1,40 @@
+# REUSE 3.3 annotations for the public repository (https://reuse.software/spec-3.3/).
+# Code is MIT and results are CC-BY-4.0 (decision 0002). Pepper&Carrot pages and their Korean
+# edition are CC-BY-4.0 by David Revoy and the Korean translators; the WIPO webtoon is CC-BY-3.0-IGO.
+version = 1
+
+[[annotations]]
+path = ["src/**", "tests/**", "studies/**/*.py", "studies/**/*.sh", "pyproject.toml", "uv.lock"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Jungho Park"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["README.md", "README.ko.md", "CITATION.cff", "model-decisions.md", "docs/**", "studies/**/results/**", "studies/**/*.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Jungho Park"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["studies/comic-image-translation/cases/**", "studies/comic-image-translation/results/translations/**", "studies/comic-image-translation/results/ko-en/translations/**", "studies/comic-image-translation/results/ko-en/degradations/**", "studies/comic-image-translation/results/ko-en/degradations.csv", "studies/comic-image-translation/results/ko-en/translations.csv", "studies/comic-image-translation/results/ko-en/judge-detection*.csv"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["David Revoy, Pepper&Carrot (https://www.peppercarrot.com)", "Korean translation: Jihoon Kim, Shikamaru Yamamoto", "2026 Jungho Park"]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["studies/comic-image-translation/cases/wipo/**", "studies/comic-image-translation/results/translations-wipo/**", "studies/comic-image-translation/results/wipo-*", "studies/comic-image-translation/results/ko-en/translations-wipo/**", "studies/comic-image-translation/results/ko-en/wipo-*"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["2020 WIPO (Let's Draw a Dream, story and art by Lee Young-wook)", "2026 Jungho Park"]
+SPDX-License-Identifier = "CC-BY-3.0-IGO"
+
+[[annotations]]
+path = ["studies/comic-image-translation/viewer/index.html", "studies/comic-image-translation/viewer/*.mjs"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Jungho Park"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["studies/comic-image-translation/viewer/icons/**", "studies/comic-image-translation/viewer/third_party/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["Google LLC (Material Symbols, https://github.com/google/material-design-icons)", "2026 Jungho Park"]
+SPDX-License-Identifier = "Apache-2.0"

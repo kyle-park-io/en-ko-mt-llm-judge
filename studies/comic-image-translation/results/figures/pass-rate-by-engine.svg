@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-labelledby="t d">
+<title id="t">엔진마다 합격률</title>
+<desc id="d">Claude 2회차 판정 모델이 이미지를 보고 주요와 치명 오류가 없다고 본 페이지 비율</desc>
+<style>text{font-family:'Pretendard', system-ui, -apple-system, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;fill:#191919}.sub{fill:#666666}.bg{fill:#ffffff}.grid{stroke:#e6e6e6;stroke-width:1}.axis{stroke:#bdbdbd;stroke-width:1}.s0{fill:#257de0}.s1{fill:#f47230}.s2{fill:#00b894}@media (prefers-color-scheme: dark){.bg{fill:#191919}text{fill:#efefef}.sub{fill:#9c9c9c}.grid{stroke:#383838}.axis{stroke:#5a5a5a}.s0{fill:#338ced}.s1{fill:#e76624}.s2{fill:#00a888}}</style>
+<rect class="bg" width="760" height="360"/>
+<text x="20" y="28" font-size="17" font-weight="600">엔진마다 합격률</text>
+<text class="sub" x="20" y="48" font-size="13">Claude 2회차 판정 모델이 이미지를 보고 주요와 치명 오류가 없다고 본 페이지 비율</text>
+<line class="grid" x1="220.0" y1="66" x2="220.0" y2="308"/>
+<text class="sub" x="220.0" y="326" font-size="12" text-anchor="middle">0%</text>
+<line class="grid" x1="337.5" y1="66" x2="337.5" y2="308"/>
+<text class="sub" x="337.5" y="326" font-size="12" text-anchor="middle">25%</text>
+<line class="grid" x1="455.0" y1="66" x2="455.0" y2="308"/>
+<text class="sub" x="455.0" y="326" font-size="12" text-anchor="middle">50%</text>
+<line class="grid" x1="572.5" y1="66" x2="572.5" y2="308"/>
+<text class="sub" x="572.5" y="326" font-size="12" text-anchor="middle">75%</text>
+<line class="grid" x1="690.0" y1="66" x2="690.0" y2="308"/>
+<text class="sub" x="690.0" y="326" font-size="12" text-anchor="middle">100%</text>
+<text class="sub" x="455.0" y="348" font-size="12" text-anchor="middle">합격률</text>
+<text x="208" y="84.0" font-size="13" text-anchor="end">Claude 이미지와 이름 대응표</text>
+<path class="s0" d="M220.0,70.0h462.2a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-462.2z"><title>Claude 이미지와 이름 대응표: 99.2%</title></path>
+<text x="692.2" y="84" font-size="12">99.2%</text>
+<text x="208" y="120.0" font-size="13" text-anchor="end">Claude 텍스트와 이름 대응표</text>
+<path class="s0" d="M220.0,106.0h434.5a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-434.5z"><title>Claude 텍스트와 이름 대응표: 93.3%</title></path>
+<text x="664.5" y="120" font-size="12">93.3%</text>
+<text x="208" y="156.0" font-size="13" text-anchor="end">Claude 텍스트</text>
+<path class="s0" d="M220.0,142.0h281.8a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-281.8z"><title>Claude 텍스트: 60.8%</title></path>
+<text x="511.8" y="156" font-size="12">60.8%</text>
+<text x="208" y="192.0" font-size="13" text-anchor="end">Claude 이미지</text>
+<path class="s0" d="M220.0,178.0h281.8a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-281.8z"><title>Claude 이미지: 60.8%</title></path>
+<text x="511.8" y="192" font-size="12">60.8%</text>
+<text x="208" y="228.0" font-size="13" text-anchor="end">Qwen3-VL-4B 텍스트</text>
+<path class="s0" d="M220.0,214.0h69.8a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-69.8z"><title>Qwen3-VL-4B 텍스트: 15.7%</title></path>
+<text x="299.8" y="228" font-size="12">15.7%</text>
+<text x="208" y="264.0" font-size="13" text-anchor="end">Qwen3-VL-4B 이미지</text>
+<path class="s0" d="M220.0,250.0h63.7a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-63.7z"><title>Qwen3-VL-4B 이미지: 14.4%</title></path>
+<text x="293.7" y="264" font-size="12">14.4%</text>
+<text x="208" y="300.0" font-size="13" text-anchor="end">opus-mt-tc-big-en-ko</text>
+<path class="s0" d="M220.0,286.0h35.0a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-35.0z"><title>opus-mt-tc-big-en-ko: 8.3%</title></path>
+<text x="265.0" y="300" font-size="12">8.3%</text>
+<line class="axis" x1="220" y1="66" x2="220" y2="308"/>
+</svg>

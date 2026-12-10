@@ -1,0 +1,23 @@
+{
+ "page": "11",
+ "engine": "claude-text",
+ "model": "claude-opus-5-5",
+ "english": [
+  "They had everything, T-shirts and all.",
+  "Didn't they get your permission to make it?",
+  "This is the first I've heard of it…",
+  "Nagul, is this keychain one of yours too?",
+  "I thought it was cute too,",
+  "so I wanted to get one…",
+  "Me too, me too. I saw someone walking around in that shirt~.",
+  "This character's been all the rage online lately. You didn't know?",
+  "Huh?",
+  "This talent of mine… Am I destined to run an ad agency someday?",
+  "Teacher! Look at this! Nagul's in big trouble!!",
+  "Huh? What is it?",
+  "I see…",
+  "Looks like they're probably making and selling it illegally…"
+ ],
+ "seconds": 6.2,
+ "cost_usd": 0.0162302
+}

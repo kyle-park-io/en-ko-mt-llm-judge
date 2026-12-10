@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" width="760" height="252" role="img" aria-labelledby="t d">
+<title id="t">엔진마다 말풍선 글 CER 중앙값</title>
+<desc id="d">SVG 글과 견준 문자 오류율, 낮을수록 정확합니다</desc>
+<style>text{font-family:'Pretendard', system-ui, -apple-system, 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;fill:#191919}.sub{fill:#666666}.bg{fill:#ffffff}.grid{stroke:#e6e6e6;stroke-width:1}.axis{stroke:#bdbdbd;stroke-width:1}.s0{fill:#257de0}.s1{fill:#f47230}.s2{fill:#00b894}@media (prefers-color-scheme: dark){.bg{fill:#191919}text{fill:#efefef}.sub{fill:#9c9c9c}.grid{stroke:#383838}.axis{stroke:#5a5a5a}.s0{fill:#338ced}.s1{fill:#e76624}.s2{fill:#00a888}}</style>
+<rect class="bg" width="760" height="252"/>
+<text x="20" y="28" font-size="17" font-weight="600">엔진마다 말풍선 글 CER 중앙값</text>
+<text class="sub" x="20" y="48" font-size="13">SVG 글과 견준 문자 오류율, 낮을수록 정확합니다</text>
+<line class="grid" x1="220.0" y1="66" x2="220.0" y2="200"/>
+<text class="sub" x="220.0" y="218" font-size="12" text-anchor="middle">0.0</text>
+<line class="grid" x1="314.0" y1="66" x2="314.0" y2="200"/>
+<text class="sub" x="314.0" y="218" font-size="12" text-anchor="middle">0.1</text>
+<line class="grid" x1="408.0" y1="66" x2="408.0" y2="200"/>
+<text class="sub" x="408.0" y="218" font-size="12" text-anchor="middle">0.2</text>
+<line class="grid" x1="502.0" y1="66" x2="502.0" y2="200"/>
+<text class="sub" x="502.0" y="218" font-size="12" text-anchor="middle">0.3</text>
+<line class="grid" x1="596.0" y1="66" x2="596.0" y2="200"/>
+<text class="sub" x="596.0" y="218" font-size="12" text-anchor="middle">0.4</text>
+<line class="grid" x1="690.0" y1="66" x2="690.0" y2="200"/>
+<text class="sub" x="690.0" y="218" font-size="12" text-anchor="middle">0.5</text>
+<text class="sub" x="455.0" y="240" font-size="12" text-anchor="middle">CER 중앙값</text>
+<text x="208" y="84.0" font-size="13" text-anchor="end">Claude</text>
+<path class="s0" d="M220.0,70.0h183.1a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-183.1z"><title>Claude: 0.199</title></path>
+<text x="413.1" y="84" font-size="12">0.199</text>
+<text x="208" y="120.0" font-size="13" text-anchor="end">Qwen3-VL-4B 4비트</text>
+<path class="s0" d="M220.0,106.0h196.2a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-196.2z"><title>Qwen3-VL-4B 4비트: 0.213</title></path>
+<text x="426.2" y="120" font-size="12">0.213</text>
+<text x="208" y="156.0" font-size="13" text-anchor="end">PP-OCRv5</text>
+<path class="s0" d="M220.0,142.0h366.4a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-366.4z"><title>PP-OCRv5: 0.394</title></path>
+<text x="596.4" y="156" font-size="12">0.394</text>
+<text x="208" y="192.0" font-size="13" text-anchor="end">Florence-2-large</text>
+<path class="s0" d="M220.0,178.0h370.1a4.0,4.0 0 0 1 4.0,4.0v10.0a4.0,4.0 0 0 1 -4.0,4.0h-370.1z"><title>Florence-2-large: 0.398</title></path>
+<text x="600.1" y="192" font-size="12">0.398</text>
+<line class="axis" x1="220" y1="66" x2="220" y2="200"/>
+</svg>

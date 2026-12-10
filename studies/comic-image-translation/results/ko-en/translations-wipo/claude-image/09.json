@@ -1,0 +1,23 @@
+{
+ "page": "09",
+ "engine": "claude-image",
+ "model": "claude-opus-5-5",
+ "english": [
+  "What about my concert~?",
+  "So what did you think of our country?",
+  "No idea what's gotten into her…",
+  "Well, the city is full of energy, and the people are so kind.",
+  "The fruit's delicious, too.",
+  "And it seems like lots of people here really love art.",
+  "When I sing a song, sing-song, sing-song~",
+  "Ooh… nice…",
+  "There were so many great souvenirs that I bought a ton.",
+  "That one, and that one… Yes. The one next to it, too…",
+  "But I hear music piracy has been giving you a lot of trouble?",
+  "Nuri here writes both the lyrics and the music, and it's been really disheartening.",
+  "I don't want to write songs anymore…",
+  "Sigh"
+ ],
+ "seconds": 8.5,
+ "cost_usd": 0.0364932
+}

@@ -1,0 +1,31 @@
+n,page,condition,item,category,severity,span,label_first,label_second,label_final
+1,E32P06,text,1,accuracy/mistranslation,major,여기 누군가가,C,C,C
+2,E01P01,blank,3,accuracy/mistranslation,major,퐁당-,C,C,C
+3,E22P03,blank,4,accuracy/mistranslation,major,콤,B,B,B
+4,E03P03,text,5,accuracy/mistranslation,major,3월,A,A,A
+5,E12P03,text,7,accuracy/mistranslation,major,총,B,B,B
+6,E09P01,text,3,accuracy/mistranslation,major,뭐지?,D,D,D
+7,E04P01,blank,1,accuracy/mistranslation,major,오전 2월,A,A,A
+8,E37P08,text,11,accuracy/mistranslation,major,내 몸에 쇳덩이를 꽂는다고 그게 남아날 것 같니...,C,C,C
+9,E24P05,text,7,accuracy/mistranslation,major,후추가,B,B,B
+10,E09P01,blank,3,accuracy/mistranslation,major,뭐지?,D,D,D
+11,E21P04,image,3,accuracy/mistranslation,major,만나서 반갑습니다,D,D,D
+12,E07P01,image,1,accuracy/mistranslation,major,당근,B,B,B
+13,E37P02,image,6,accuracy/mistranslation,major,후추,B,B,B
+14,E03P02,image,4,fluency/spelling,major,들려주셔서,A,A,A
+15,E37P02,text,4,accuracy/mistranslation,major,칠미,B,B,B
+16,E03P03,blank,5,accuracy/mistranslation,major,오후 3월,A,A,A
+17,E29P02,blank,6,accuracy/mistranslation,major,후추야,B,B,B
+18,E21P06,blank,3,accuracy/omission,major,이 분,D,D,D
+19,E31P07,text,3,accuracy/mistranslation,major,후추에게,C,C,C
+20,E11P02,blank,5,accuracy/mistranslation,major,모두에게 나쁜,A,A,A
+21,E18P02,image,8,accuracy/mistranslation,major,잘 했어,D,C,C
+22,E01P01,image,3,accuracy/mistranslation,major,퐁당-,C,C,C
+23,E14P05,text,4,accuracy/mistranslation,major,후추,B,B,B
+24,E16P03,text,3,accuracy/mistranslation,major,너한테 좋은 내용 가르쳐 줬을 게다,A,A,A
+25,E17P01,blank,3,accuracy/mistranslation,major,전 진짜 마법을 배워본 적이 없어요,B,D,B
+26,E12P03,text,5,accuracy/omission,major,늙어빠진 까마귀,D,D,D
+27,E04P01,image,1,accuracy/mistranslation,major,오전 2월,A,A,A
+28,E01P01,text,3,accuracy/mistranslation,major,퐁당-,C,C,C
+29,E17P05,image,6,accuracy/mistranslation,major,근데 포션은?...,C,C,C
+30,E06P09,blank,4,accuracy/mistranslation,major,무슨 포션을 쓴 거죠,B,B,B

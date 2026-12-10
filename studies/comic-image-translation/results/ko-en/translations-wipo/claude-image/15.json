@@ -1,0 +1,22 @@
+{
+ "page": "15",
+ "engine": "claude-image",
+ "model": "claude-opus-5-5",
+ "english": [
+  "Yikes!",
+  "Ow!",
+  "Whoa!",
+  "CRASH",
+  "Ugh, what just happened?",
+  "Are you kids okay?",
+  "Yeah~",
+  "Ah! You're...!",
+  "You're Mip!",
+  "Uh... how did you recognize me?",
+  "Ah... I feel faint.",
+  "......",
+  "*swoon*"
+ ],
+ "seconds": 6.7,
+ "cost_usd": 0.031025
+}

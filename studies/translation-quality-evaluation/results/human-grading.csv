@@ -1,0 +1,4 @@
+engine,graded,agree,agreement,ci95,kappa,p_pos,p_neg,sheet_pass,llm_pass
+production-drafts,40,31,0.775,0.625-0.877,-0.047,0.873,0.000,39,32
+opus-mt-tc-big-en-ko,20,20,1.000,0.839-1.000,,,1.000,0,0
+all,60,51,0.850,0.739-0.919,0.694,0.873,0.816,39,32

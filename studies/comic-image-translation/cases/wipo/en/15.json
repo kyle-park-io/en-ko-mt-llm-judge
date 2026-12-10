@@ -1,0 +1,21 @@
+{
+ "page": "15",
+ "lang": "en",
+ "model": "claude-sonnet-5-5",
+ "items": [
+  "Oh my!",
+  "Gosh!",
+  "Oops!",
+  "Thud",
+  "Ugh, What's this?",
+  "Kids, are you OK?",
+  "Yes~",
+  "Whoops! You!",
+  "It's you, Mip!",
+  "How did you recognize me?",
+  "Ah... I feel dizzy.",
+  "......"
+ ],
+ "seconds": 7.3,
+ "cost_usd": 0.015475099999999999
+}

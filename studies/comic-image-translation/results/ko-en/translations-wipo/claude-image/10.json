@@ -1,0 +1,25 @@
+{
+ "page": "10",
+ "engine": "claude-image",
+ "model": "claude-opus-5-5",
+ "english": [
+  "We also heard that albums we never officially released were going around.",
+  "Look at this.",
+  "But we haven't even released an album yet...",
+  "Don't tell me that was a bootleg site?",
+  "I bought tons of songs",
+  "and merch...",
+  "A few days later",
+  "Nagul! Did you sign a deal to make merch or something?",
+  "What?",
+  "What on earth are you talking about?",
+  "I'm asking, did you ever agree to make and sell merch?",
+  "I went out downtown yesterday,",
+  "and stuff made with your character was selling like crazy!",
+  "Plushies,",
+  "badges...",
+  "pencil cases, school supplies, you name it..."
+ ],
+ "seconds": 7.1,
+ "cost_usd": 0.033673400000000006
+}

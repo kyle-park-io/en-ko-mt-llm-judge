@@ -1,0 +1,20 @@
+{
+ "page": "03",
+ "engine": "claude-text",
+ "model": "claude-opus-5-5",
+ "english": [
+  "Naring and Nagul's School",
+  "StarStar's 5th album is SO good~!",
+  "The dance this time is amazing too, right? Our oppas are the best best BEST~~!!",
+  "What? Their 5th album is out?!",
+  "Wow, look at you. Are you even a real fan?",
+  "I already downloaded every song from the BulBulXX site~!",
+  "Huh?",
+  "What site?",
+  "The BulBulXX site! It has everything! Music, photos, merch...",
+  "Whoa~! Awesome! I'm signing up right now!",
+  "Guys! Hu~~~~ge news! Breaking news just came out!!"
+ ],
+ "seconds": 4.1,
+ "cost_usd": 0.011326200000000002
+}

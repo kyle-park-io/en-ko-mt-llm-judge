@@ -1,0 +1,23 @@
+{
+ "page": "09",
+ "lang": "en",
+ "model": "claude-sonnet-5-5",
+ "items": [
+  "What can I do about this concert~",
+  "What is your first impression of this country?",
+  "I don't know what's wrong with her...",
+  "Yeah, the city is vibrant and the people very friendly.",
+  "And lots of delicious fruits.",
+  "There seem to be lots of people who love art.",
+  "Sing-a-long-a-ling...",
+  "Oh... that's fantastic...",
+  "I bought plenty of cool souvenirs.",
+  "This... and that... Yes, that too.",
+  "We heard that you are concerned music piracy.",
+  "Nuri is a songwriter, now he has lost his passion for music.",
+  "I don't want to write any more songs...",
+  "Sigh"
+ ],
+ "seconds": 7.0,
+ "cost_usd": 0.0165351
+}

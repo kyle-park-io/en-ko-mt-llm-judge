@@ -1,0 +1,31 @@
+n,page,condition,item,category,severity,span,label_first,label_second,label_final
+1,E19P04,blank,3,accuracy/mistranslation,major,말총머리로다,A,A,A
+2,E01P02,text,4,accuracy/addition,major,안 돼! 꿈도 꾸지 마!,C,C,C
+3,E17P01,blank,3,accuracy/mistranslation,major,전 진짜 마법을 배워본 적이 없어요!,B,D,B
+4,E03P07,image,6,accuracy/omission,major,최고의 포션을 만들 준비는 다 됐어,D,D,D
+5,E11P02,text,5,accuracy/mistranslation,major,모두에게 나쁜...,A,A,A
+6,E06P05,image,62,fluency/grammar,major,포션은,C,C,C
+7,E04P01,text,1,accuracy/mistranslation,major,오전 2월,A,A,A
+8,E22P03,image,1,accuracy/mistranslation,major,이왕이면 다홍치마죠,A,B,A
+9,E24P05,image,9,accuracy/mistranslation,major,교감,A,A,A
+10,E29P01,blank,6,accuracy/omission,major,새로운 세계를 보여주렴!,A,A,A
+11,E17P05,text,2,fluency/grammar,major,좋았잖아,D,A,D
+12,E29P01,image,6,accuracy/omission,major,자라나서 내가 새로운 세계를 보여주렴!,A,A,A
+13,E24P05,blank,9,accuracy/mistranslation,major,교감,A,A,A
+14,E16P03,image,3,accuracy/mistranslation,major,좋은 내용 가르쳐 줬을 게다! 마법보다 더 중요한 내용을!,A,A,A
+15,E01P02,image,3,accuracy/addition,major,하... 완벽해,C,C,C
+16,E26P06,blank,1,accuracy/mistranslation,major,잠시만,B,B,B
+17,E03P07,text,6,accuracy/omission,major,최고의 포션을 만들 준비는 다 됐어,D,D,D
+18,E26P02,image,11,accuracy/mistranslation,major,충분한 휴식으로,D,D,D
+19,E07P02,blank,6,accuracy/addition,major,당근아,B,D,B
+20,E17P05,text,7,accuracy/mistranslation,major,진짜,C,C,C
+21,E37P01,text,4,accuracy/mistranslation,major,먹을 거를 챙겨서 올라가자,A,D,A
+22,E19P04,text,7,accuracy/mistranslation,major,마녀가 뭘 했는지 아니까 까무러치겠어요,D,D,D
+23,E21P04,text,3,accuracy/mistranslation,major,만나서 반갑습니다,D,D,D
+24,E18P02,image,8,accuracy/mistranslation,major,잘 했어,C,D,C
+25,E07P05,blank,1,accuracy/mistranslation,major,지금          ?,C,C,C
+26,E01P02,text,3,accuracy/addition,major,하... 완벽해,C,C,C
+27,E13P03,image,10,accuracy/mistranslation,major,그런 말 해주니까 고맙네,D,D,D
+28,E12P03,blank,7,accuracy/mistranslation,major,총,B,B,B
+29,E17P05,image,6,accuracy/mistranslation,major,근데 포션은?...,C,C,C
+30,E29P03,text,13,accuracy/mistranslation,major,카오사의 지혜로 무엇을 보여줄 수 있을까...,C,C,C

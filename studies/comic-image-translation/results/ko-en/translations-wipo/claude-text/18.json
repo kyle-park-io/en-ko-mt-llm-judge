@@ -1,0 +1,27 @@
+{
+ "page": "18",
+ "engine": "claude-text",
+ "model": "claude-opus-5-5",
+ "english": [
+  "What are you doing over there?",
+  "Scribble scribble",
+  "Here you go~!",
+  "Huh? What's this?",
+  "To Mip",
+  "Nagul",
+  "That drawing on your T-shirt is my drawing.",
+  "What??",
+  "Bootleg merch!",
+  "I bought this T-shirt on the street after I got here.",
+  "If it's bootleg, I'm really sorry...",
+  "It's okay~. But will you promise to only buy official merch from now on?",
+  "Haha... Of course!",
+  "I'll definitely keep that in mind~! I'm embarrassed too.",
+  "Star Star, I love you",
+  "I miss you!",
+  "Nuri!",
+  "Mip! Mip!"
+ ],
+ "seconds": 4.7,
+ "cost_usd": 0.013738199999999999
+}
