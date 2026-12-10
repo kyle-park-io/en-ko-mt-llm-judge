@@ -445,9 +445,9 @@ function render(){
   const enLine=(en,k,rows)=>`<article class="line" id="line-${k+1}" data-line="${k+1}"><div class="src"><button class="srcnum" data-line="${k+1}" aria-label="그림에서 ${k+1}번 말풍선 보기"><span class="num">${k+1}</span></button><p lang="en" data-copy-skip>${esc(en)}</p></div><dl class="tr">${rows}</dl></article>`;
   if(p.paired===false){
     document.getElementById('lines').innerHTML=`<p class="sublead">${p.english.length!==p.official.length?`영어판은 대사 ${p.english.length}줄, 한국어판은 ${p.official.length}줄이라 영어 대사와 공식 번역을 따로 표시합니다.`:`영어판과 한국어판의 대사 수(${p.english.length}줄)는 같지만 한국어판의 말풍선 차례가 달라 영어 대사와 공식 번역을 따로 표시합니다.`} 엔진 번역과 판정은 다른 페이지와 같은 방식입니다.</p>`
-      +`<h3>영어판 대사와 엔진 번역</h3><div class="lines">${p.english.map((en,k)=>enLine(en,k,engineRows(k))).join('')}</div>`
       +`<h3>공식 한국어 번역</h3><p class="sublead">이 목록의 번호는 한국어판 말풍선의 차례입니다. 그림의 주황 번호는 영어판 차례라 서로 다르고, 아래 판정 결과의 대사 번호는 이 목록의 번호를 따릅니다.</p><ol class="kolist">${p.official.map((ko,k)=>{const m=k+1;
-        return `<li class="kol" id="ko-${m}" data-ko="${m}"><div class="src"><span class="num ko" aria-hidden="true">${m}</span><p data-copy-skip>${esc(ko)}</p></div></li>`}).join('')}</ol>`;
+        return `<li class="kol" id="ko-${m}" data-ko="${m}"><div class="src"><span class="num ko" aria-hidden="true">${m}</span><p data-copy-skip>${esc(ko)}</p></div></li>`}).join('')}</ol>`
+      +`<h3>영어판 대사와 엔진 번역</h3><div class="lines">${p.english.map((en,k)=>enLine(en,k,engineRows(k))).join('')}</div>`;
   }else{
     document.getElementById('lines').innerHTML=`<div class="lines">${p.english.map((en,k)=>{const m=k+1;
       return enLine(en,k,`<dt class="ref">공식 번역 ${q('ref','공식 번역')}</dt><dd class="ref" data-copy-skip>${esc(p.official[k])}</dd>`+engineRows(k))}).join('')}</div>`;
