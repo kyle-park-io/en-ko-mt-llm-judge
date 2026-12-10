@@ -91,7 +91,9 @@ main .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40
 @media (hover:none),(max-width:900px){.lens{display:none}}
 
 h2{font-size:17px;font-weight:700;margin:0 0 4px;display:flex;align-items:center;gap:6px}
-.lead{margin:0 0 12px;font-size:15px;color:var(--on-surface-2)}
+.lead{margin:0 0 12px;font-size:15px;color:var(--on-surface-2);max-width:68ch}
+.intro{margin:0 0 8px;font-size:15px;color:var(--on-surface-2);max-width:68ch}
+.kdef{display:block;font-size:13px;color:var(--on-surface-3)}
 section+section{margin-top:40px}
 
 /* ? buttons and the shared tooltip (APG tooltip pattern, WCAG 1.4.13) */
@@ -236,7 +238,7 @@ dialog.full::backdrop{background:#000}
     <div class="right"><nav aria-label="외부 링크"><a href="https://github.com/kyle-park-io/en-ko-mt-llm-judge">GitHub 리포지토리</a><a href="https://github.com/kyle-park-io/en-ko-mt-llm-judge/blob/main/docs/datasheet.md">데이터 출처와 라이선스</a></nav></div>
   </div></div>
   <div class="pagenav"><div class="wrap"><nav class="thumbs" aria-label="페이지" id="thumbs" data-size-ok="페이지 그림 줄"></nav></div></div>
-  <div class="pagehead"><div class="wrap"><h1 id="title"></h1></div></div>
+  <div class="pagehead"><div class="wrap"><p class="intro">영어 웹코믹 Pepper&amp;Carrot 120페이지마다 공식 한국어판과 번역 엔진 네 개의 번역을 나란히 놓고, LLM 판정 모델이 그림을 봐야만 보이는 번역 오류를 잡는지 시험한 결과를 보여 줍니다.</p><h1 id="title"></h1></div></div>
 </header>
 <main><div class="wrap">
   <figure class="fig" id="fig">
@@ -251,7 +253,7 @@ dialog.full::backdrop{background:#000}
   <div>
     <section aria-labelledby="h-judge">
       <h2 id="h-judge">오류를 넣은 번역을 판정한 결과</h2>
-      <p class="lead">공식 번역의 대사 한 줄을 그림과 맞지 않게 바꾸고, 판정 모델이 그 대사를 오류로 잡는지 시험합니다.</p>
+      <p class="lead">웹툰 번역에는 대사만 읽으면 자연스럽지만 그림과 맞지 않는 오류가 있습니다. 누가 누구에게 말하는지, 그림 속 물건이 무엇인지, 표정에 맞는 말투, 인물의 동작을 대사만 보고 옮기다 틀리는 경우입니다. 이 시험은 Claude Opus 5.5(claude-opus-5-5)에게 공식 번역의 대사 한 줄을, 영어 대사만 읽으면 맞는 번역으로 보이되 그림과는 어긋나게 바꾸도록 지시해 만들었습니다. 그 조건을 지켰는지는 사람이 확인하지 않았습니다.</p><p class="lead">그다음 판정 모델에게 대사만 줄 때, 페이지 그림을 함께 줄 때, 같은 크기의 빈 그림을 줄 때 바꾼 줄을 오류로 짚는지 견줬습니다. 빈 그림은 그림이 있다는 사실만으로 결과가 바뀌는지 가르려고 넣은 조건입니다.</p><p class="lead">아래 '결과'는 바꾼 줄에 심각도와 상관없이 오류를 붙였는지입니다. 120페이지 전체로는 대사만 74.2%, 페이지 그림 88.3%, 빈 그림 70.8%였습니다. 주요 오류 이상으로 매기고 공식 번역의 같은 줄은 짚지 않은 페이지만 세면 22.5%, 45.0%, 20.0%로, 그림의 내용을 줄 때 두 배였습니다.</p>
       <dl class="facts" id="judge-facts"></dl>
       <table class="judge"><thead><tr><th>판정 조건</th><th>결과</th><th>오류로 표시한 대사</th></tr></thead><tbody id="judge"></tbody></table>
     </section>
@@ -342,11 +344,12 @@ function render(){
     const fl=(j.flagged||'').split(' ').filter(Boolean),flags=fl.length?fl.map(ref).join(''):'없음';
     const tag=hit?`<span class="stag stag-success">${STAG.ok}감지됨</span>`:`<span class="stag stag-danger">${STAG.bad}감지되지 않음</span>`;
     return `<tr><td>${COND[k]} ${q(k,COND[k])}</td><td>${tag}<div class="flags flags-m">오류로 표시한 대사 ${flags}</div></td><td><div class="flags">${flags}</div></td></tr>`}).join('');
-  const injected=(k,m)=>`<dt>오류를 넣은 번역 ${q('inj','오류를 넣은 번역')}</dt><dd data-copy-skip>${diff(p.official[k],d.korean[k])}</dd><dd class="smsg-cell"><div class="smsg is-danger">${ICON_INFO}<p class="smsg-title">오류를 넣은 이유</p><dl><dt>오류 유형</dt><dd data-copy-skip>${esc(meta.kinds[d.kind])}</dd><dt>어긋나는 이유</dt><dd data-copy-skip>${quoteSeg(d.why_ko,p.official[k],d.korean[k])} <button class="more" data-en="${m}" aria-expanded="false">원문 보기</button><p class="en-why" id="en-why-${m}" lang="en" hidden>${esc(d.why)}</p></dd></dl></div></dd>`;
+  const KIND_DEF={'화자와 청자':'누가 말하는지, 누구에게 말하는지, 높임말을 바꾼 오류','지시 대상':'그림 속 물건이나 인물을 다른 것으로 옮긴 오류','말투':'표정이나 장면과 맞지 않는 말투로 옮긴 오류','행동과 상태':'그림 속 동작이나 상태와 맞지 않게 옮긴 오류'};
+  const injected=(k,m)=>`<dt>오류를 넣은 번역 ${q('inj','오류를 넣은 번역')}</dt><dd data-copy-skip>${diff(p.official[k],d.korean[k])}</dd><dd class="smsg-cell"><div class="smsg is-danger">${ICON_INFO}<p class="smsg-title">오류를 넣은 이유</p><dl><dt>오류 유형</dt><dd data-copy-skip>${esc(meta.kinds[d.kind])}<span class="kdef">${esc(KIND_DEF[meta.kinds[d.kind]]||'')}</span></dd><dt>어긋나는 이유</dt><dd data-copy-skip>${quoteSeg(d.why_ko,p.official[k],d.korean[k])} <button class="more" data-en="${m}" aria-expanded="false">원문 보기</button><p class="en-why" id="en-why-${m}" lang="en" hidden>${esc(d.why)}</p></dd></dl></div></dd>`;
   const engineRows=k=>meta.engines.filter(([e])=>p.engines[e]).map(([e,name])=>`<dt><span class="dot" style="background:var(${ENGINE_COLOR[e]})" aria-hidden="true"></span>${esc(name)} ${q(e,name)}</dt><dd data-copy-skip>${esc(p.engines[e].korean[k]??'')}</dd>`).join('');
   const enLine=(en,k,rows)=>`<article class="line" id="line-${k+1}" data-line="${k+1}"><div class="src"><button class="srcnum" data-line="${k+1}" aria-label="그림에서 ${k+1}번 말풍선 보기"><span class="num">${k+1}</span></button><p lang="en" data-copy-skip>${esc(en)}</p></div><dl class="tr">${rows}</dl></article>`;
   if(p.paired===false){
-    document.getElementById('lines').innerHTML=`<p class="sublead">이 페이지는 한국어판이 말풍선을 영어판과 다르게 나누거나 합쳐서, 영어 대사와 공식 번역을 따로 보여 줍니다.</p>`
+    document.getElementById('lines').innerHTML=`<p class="sublead">${p.english.length!==p.official.length?`영어판은 대사 ${p.english.length}줄, 한국어판은 ${p.official.length}줄이라 영어 대사와 공식 번역을 따로 보여 줍니다.`:`영어판과 한국어판의 대사 수(${p.english.length}줄)는 같지만 한국어판의 말풍선 차례가 달라 영어 대사와 공식 번역을 따로 보여 줍니다.`} 엔진 번역과 판정은 다른 페이지와 같은 방식입니다.</p>`
       +`<h3>영어판 대사와 엔진 번역</h3><div class="lines">${p.english.map((en,k)=>enLine(en,k,engineRows(k))).join('')}</div>`
       +`<h3>공식 번역</h3><p class="sublead">번호는 한국어판의 읽는 차례라 그림의 주황 번호와 다릅니다. 판정 결과의 대사 번호는 이 목록의 번호입니다.</p><ol class="kolist">${p.official.map((ko,k)=>{const m=k+1;
         return `<li class="kol" id="ko-${m}" data-ko="${m}"><div class="src"><span class="num ko" aria-hidden="true">${m}</span><p data-copy-skip>${esc(ko)}</p></div>${m===d.item?`<dl class="tr">${injected(k,m)}</dl>`:''}</li>`}).join('')}</ol>`;
