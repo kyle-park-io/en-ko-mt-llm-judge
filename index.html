@@ -92,7 +92,26 @@ main .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40
 
 h2{font-size:17px;font-weight:700;margin:0 0 4px;display:flex;align-items:center;gap:6px}
 .lead{margin:0 0 12px;font-size:15px;color:var(--on-surface-2);max-width:68ch}
-.intro{margin:0 0 8px;font-size:15px;color:var(--on-surface-2);max-width:68ch}
+.sitehead .wrap{padding-top:24px;padding-bottom:24px}
+.pagehead h2{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 6px;font-weight:700}
+@media (max-width:640px){.pagehead h2{font-size:24px}}
+.sitehead h1{margin:0;font-size:44px;line-height:1.2;font-weight:700;letter-spacing:-.02em}
+.sitehead .lede{margin:22px 0 0;font-size:19px;line-height:1.6;color:var(--on-surface-2);max-width:713px}
+@media (max-width:640px){.sitehead h1{font-size:32px}.sitehead .lede{margin-top:26px;font-size:18px}}
+.overall{margin-top:20px;border-collapse:collapse;font-size:15px;width:100%;max-width:760px}
+.overall thead th.n{width:13em}
+@media (max-width:640px){.overall thead th.n{width:auto;white-space:normal}}
+.overall caption{text-align:left;font-weight:600;font-size:15px;padding-bottom:8px}
+.overall th,.overall td{padding:10px 12px;border-bottom:1px solid var(--neutral-6);text-align:left;vertical-align:baseline}
+.overall thead th{font-size:14px;font-weight:600;color:var(--on-surface-3);border-bottom:1.5px solid var(--on-surface)}
+.overall tbody th{font-weight:400}
+.overall .n{text-align:right;white-space:nowrap}
+.overall td.n{font-size:17px;font-weight:600}
+.overall .cnt{display:block;font-size:13px;font-weight:400;color:var(--on-surface-3)}
+.overall .key .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--primary);margin-right:8px;vertical-align:middle}
+.overall-sec{grid-column:1/-1;margin-top:32px;padding-top:32px;border-top:1px solid var(--neutral-6)}
+.method{margin:20px 0 0;font-size:14px;line-height:1.6;color:var(--on-surface-3);max-width:68ch}
+@media (max-width:640px){.overall{font-size:14px}.overall th,.overall td{padding:8px 6px}.overall td.n{font-size:15px}}
 .kdef{display:block;font-size:13px;color:var(--on-surface-3)}
 section+section{margin-top:40px}
 
@@ -149,7 +168,9 @@ section+section{margin-top:40px}
 .dot{width:8px;height:8px;border-radius:50%;flex:none}
 /* Pages whose Korean edition split or merged bubbles: the official lines in the Korean edition's own order.
    Their numbers are outlined so they read apart from the filled pin numbers of the English lines. */
-.num.ko{background:var(--surface);color:var(--on-surface);box-shadow:inset 0 0 0 1.5px var(--on-surface-3)}
+.num.ko{display:inline-block;width:auto;height:auto;border-radius:0;background:none;color:var(--on-surface-2);font:600 15px/1.6 Pretendard;font-variant-numeric:tabular-nums}
+.num.ko::after{content:"."}
+.koref{text-decoration:underline;text-decoration-color:var(--neutral-7);text-underline-offset:3px}
 h3{font-size:15px;font-weight:700;margin:28px 0 4px}
 h3:first-of-type{margin-top:12px}
 .sublead{margin:0 0 12px;font-size:14px;color:var(--on-surface-3)}
@@ -224,7 +245,7 @@ dialog.full::backdrop{background:#000}
   .tr dt{padding-top:8px}
   h1{font-size:24px}
   .sitebar .wrap{flex-wrap:wrap;row-gap:0;padding-top:8px}
-  .sitebar nav{margin-left:-8px;flex-wrap:nowrap}
+  .sitebar nav{margin-left:-8px;flex-wrap:wrap}
   .sitebar nav a{padding:0 8px;font-size:13px}
     .arrow.prev{left:4px}.arrow.next{right:4px}
 }
@@ -235,10 +256,15 @@ dialog.full::backdrop{background:#000}
 <header>
   <div class="sitebar"><div class="wrap">
     <a class="name" href="index.html" data-copy-skip>영한 번역 평가</a>
-    <div class="right"><nav aria-label="외부 링크"><a href="https://github.com/kyle-park-io/en-ko-mt-llm-judge">GitHub 리포지토리</a><a href="https://github.com/kyle-park-io/en-ko-mt-llm-judge/blob/main/docs/datasheet.md">데이터 출처와 라이선스</a></nav></div>
+    <div class="right"><nav aria-label="탐색 메뉴"><a href="#h-overall">전체 결과와 시험 방법</a><a href="https://github.com/kyle-park-io/en-ko-mt-llm-judge">GitHub 리포지토리</a><a href="https://github.com/kyle-park-io/en-ko-mt-llm-judge/blob/main/docs/datasheet.md">데이터 출처와 라이선스</a></nav></div>
   </div></div>
+<section class="sitehead" aria-labelledby="h-site"><div class="wrap">
+    <h1 id="h-site">그림을 봐야 보이는 번역 오류를 판정 모델이 잡는가</h1>
+    <p class="lede">영어 웹코믹 Pepper&amp;Carrot 120페이지의 공식 한국어 번역에서 한 줄씩을 그림과 어긋나게 고치고, 판정 모델이 그 줄을 오류로 짚는지 시험했습니다. 페이지 그림을 함께 주면 엄격한 기준으로 짚은 페이지가 22.5%에서 45.0%로 두 배가 됐습니다.</p>
+
+  </div></section>
   <div class="pagenav"><div class="wrap"><nav class="thumbs" aria-label="페이지" id="thumbs" data-size-ok="페이지 그림 줄"></nav></div></div>
-  <div class="pagehead"><div class="wrap"><p class="intro">영어 웹코믹 Pepper&amp;Carrot 120페이지마다 공식 한국어판과 번역 엔진 네 개의 번역을 나란히 놓고, LLM 판정 모델이 그림을 봐야만 보이는 번역 오류를 잡는지 시험한 결과를 보여 줍니다.</p><h1 id="title"></h1></div></div>
+  <div class="pagehead"><div class="wrap"><h2 id="title"></h2></div></div>
 </header>
 <main><div class="wrap">
   <figure class="fig" id="fig">
@@ -251,15 +277,15 @@ dialog.full::backdrop{background:#000}
     <figcaption>영어판 원본</figcaption>
   </figure>
   <div>
-    <section aria-labelledby="h-judge">
-      <h2 id="h-judge">오류를 넣은 번역을 판정한 결과</h2>
-      <p class="lead">웹툰 번역에는 대사만 읽으면 자연스럽지만 그림과 맞지 않는 오류가 있습니다. 누가 누구에게 말하는지, 그림 속 물건이 무엇인지, 표정에 맞는 말투, 인물의 동작을 대사만 보고 옮기다 틀리는 경우입니다. 이 시험은 Claude Opus 5.5(claude-opus-5-5)에게 공식 번역의 대사 한 줄을, 영어 대사만 읽으면 맞는 번역으로 보이되 그림과는 어긋나게 바꾸도록 지시해 만들었습니다. 그 조건을 지켰는지는 사람이 확인하지 않았습니다.</p><p class="lead">그다음 판정 모델에게 대사만 줄 때, 페이지 그림을 함께 줄 때, 같은 크기의 빈 그림을 줄 때 바꾼 줄을 오류로 짚는지 견줬습니다. 빈 그림은 그림이 있다는 사실만으로 결과가 바뀌는지 가르려고 넣은 조건입니다.</p><p class="lead">아래 '결과'는 바꾼 줄에 심각도와 상관없이 오류를 붙였는지입니다. 120페이지 전체로는 대사만 74.2%, 페이지 그림 88.3%, 빈 그림 70.8%였습니다. 주요 오류 이상으로 매기고 공식 번역의 같은 줄은 짚지 않은 페이지만 세면 22.5%, 45.0%, 20.0%로, 그림의 내용을 줄 때 두 배였습니다.</p>
-      <dl class="facts" id="judge-facts"></dl>
-      <table class="judge"><thead><tr><th>판정 조건</th><th>결과</th><th>오류로 표시한 대사</th></tr></thead><tbody id="judge"></tbody></table>
-    </section>
     <section aria-labelledby="h-lines">
       <h2 id="h-lines">대사와 번역</h2>
       <div id="lines"></div>
+    </section>
+    <section aria-labelledby="h-judge">
+      <h2 id="h-judge">오류를 넣은 번역을 판정한 결과</h2>
+      <p class="lead" id="judge-lead"></p>
+      <dl class="facts" id="judge-facts"></dl>
+      <table class="judge"><thead><tr><th>판정 조건</th><th>결과</th><th>오류로 표시한 대사</th></tr></thead><tbody id="judge"></tbody></table>
     </section>
     <section aria-labelledby="h-scores">
       <h2 id="h-scores">자동 평가 점수</h2>
@@ -269,6 +295,17 @@ dialog.full::backdrop{background:#000}
       <p class="tnote">COMET 모델 <a href="https://huggingface.co/Unbabel/wmt22-comet-da">Unbabel/wmt22-comet-da</a></p>
     </section>
   </div>
+    <section class="overall-sec" aria-labelledby="h-overall">
+      <h2 id="h-overall">120페이지 전체 결과와 시험 방법</h2>
+    <table class="overall">
+      <thead><tr><th scope="col">판정 조건</th><th scope="col" class="n">심각도와 상관없이 짚은 페이지</th><th scope="col" class="n">엄격한 기준으로 짚은 페이지</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">대사만 보고 판정</th><td class="n">74.2%<span class="cnt">89/120</span></td><td class="n">22.5%<span class="cnt">27/120</span></td></tr>
+        <tr><th scope="row">페이지 그림과 함께 판정</th><td class="n">88.3%<span class="cnt">106/120</span></td><td class="n key"><span class="dot" aria-hidden="true"></span>45.0%<span class="cnt">54/120</span></td></tr>
+        <tr><th scope="row">빈 그림과 함께 판정</th><td class="n">70.8%<span class="cnt">85/120</span></td><td class="n">20.0%<span class="cnt">24/120</span></td></tr>
+      </tbody></table>
+    <p class="method">엄격한 기준은 고친 줄을 주요 오류 이상으로 매기고, 고치지 않은 공식 번역의 같은 줄은 짚지 않은 페이지만 셉니다. 고친 번역은 Claude Opus 5.5(claude-opus-5-5)에게 영어 대사만 읽으면 맞는 번역으로 보이되 그림과는 어긋나게 한 줄을 바꾸라고 지시해 만들었습니다. 지시를 지켰는지는 사람이 확인하지 않았고, 확인 모델(4비트 Qwen3-VL-4B)이 답을 낸 113건 가운데 지시대로 만들어졌다고 확인된 것은 0건이었습니다. 빈 그림은 그림이 있다는 사실만으로 결과가 바뀌는지 가르려고 넣은 조건입니다.</p>
+    </section>
 </div></main>
 <footer><div class="wrap" id="credit"></div></footer>
 <div id="tip" role="tooltip"></div>
@@ -323,7 +360,7 @@ function quoteSeg(why,a,b){let p=0;while(p<a.length&&p<b.length&&a[p]===b[p])p++
   const seg=b.slice(p,b.length-t).trim();if(!seg)return esc(why);const m=new RegExp('(^|[\\s(])('+seg.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?=[은는이가을를의와과도로]?(?:[\\s,.]|$))').exec(why);
   return m?esc(why.slice(0,m.index+m[1].length))+'“'+esc(m[2])+'”'+esc(why.slice(m.index+m[1].length+m[2].length)):esc(why)}
 const numref=n=>`<button class="numref" data-size-ok="본문 안 대사 링크" data-line="${n}"><span class="num" aria-hidden="true">${n}</span>${n}번 대사</button>`;
-const koref=n=>`<button class="numref" data-size-ok="본문 안 대사 링크" data-ko="${n}"><span class="num ko" aria-hidden="true">${n}</span>${n}번 대사</button>`;
+const koref=n=>`<button class="numref koref" data-size-ok="본문 안 대사 링크" data-ko="${n}">${n}번 대사</button>`;
 
 function render(){
   const s=state(),p=pages[s.i],d=p.degradation,n=p.english.length;
@@ -339,7 +376,8 @@ function render(){
   prev.innerHTML=svg('l');next.innerHTML=svg('r');prev.hidden=s.i===0;next.hidden=s.i===pages.length-1;
   const jm=meta.judge.match(/^(.*)\((.*)\)$/)||[null,meta.judge,''];
   const ref=p.paired===false?koref:numref;
-  document.getElementById('judge-facts').innerHTML=`<dt>바꾼 대사</dt><dd>${ref(d.item)}</dd><dt>판정 모델</dt><dd data-copy-skip><span>${esc(jm[1])}</span>${jm[2]?`<span class="mid">${esc(jm[2])}</span>`:''}</dd><dt>판정 지시문</dt><dd data-copy-skip>${esc(meta.judge_prompt||'')}</dd>`;
+  document.getElementById('judge-lead').innerHTML=`이 페이지는 ${p.paired===false?'한국어판 차례로 ':''}${d.item}번 대사를 그림과 어긋나게 고쳤습니다. ${esc(d.why_ko||'')}`;
+  document.getElementById('judge-facts').innerHTML=`<dt>바꾼 대사</dt><dd>${ref(d.item)}</dd><dt>판정 모델</dt><dd data-copy-skip><span>${esc(jm[1])}</span>${jm[2]?`<span class="mid">${esc(jm[2])}</span>`:''}</dd><dt>판정 프롬프트</dt><dd data-copy-skip>${esc(meta.judge_prompt||'')}</dd>`;
   document.getElementById('judge').innerHTML=meta.conditions.map(([k])=>{const j=p.judge[k]||{};const hit=j.detected==='1';
     const fl=(j.flagged||'').split(' ').filter(Boolean),flags=fl.length?fl.map(ref).join(''):'없음';
     const tag=hit?`<span class="stag stag-success">${STAG.ok}감지됨</span>`:`<span class="stag stag-danger">${STAG.bad}감지되지 않음</span>`;
