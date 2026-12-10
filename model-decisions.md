@@ -23,7 +23,7 @@
 
 ## 단계마다의 결정
 
-표의 측정값은 근거 파일과 보고서(출처 대조를 거친 버전 0.6)의 값을 옮긴 것이고, 통과율은 치명 오류와 주요 오류가 없는 글이나 페이지의 비율입니다. 같은 날 세 번 판정한 값은 범위로 적었습니다. 비용은 구독의 `claude -p`가 알린 API 환산 값이라 실제로 나간 돈은 0이고(결정 0003), 오픈 모델은 데스크탑 GTX 1660 SUPER 6GB에서 실행했습니다. 라이선스는 2026-12-09에 오픈 모델은 Hugging Face 모델 카드의 라이선스 칸에서, Claude는 [Anthropic Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms)에서, Gemini는 [Gemini API Additional Terms of Service](https://ai.google.dev/gemini-api/terms)에서 확인했습니다. Claude는 말풍선 글 읽기와 판정에 `claude-sonnet-5-5`를, 연구가 직접 부른 번역(제로샷 Claude, 웹코믹 번역)과 고쳐 쓰기에 `claude-opus-5-5`를 썼습니다. 운영 초안은 2026-10-08부터 `claude-opus-5-5`이고 2026-10-08 전에는 운영자의 Claude Code 설정을 따랐습니다(공개 README 「사용한 모델」 표). 경로 없이 적은 근거 파일은 `studies/translation-quality-evaluation/results/`에 있습니다.
+표의 측정값은 근거 파일과 보고서(출처 대조를 거친 버전 0.6)의 값을 옮긴 것이고, 통과율은 중대 오류와 주요 오류가 없는 글이나 페이지의 비율입니다. 같은 날 세 번 판정한 값은 범위로 적었습니다. 비용은 구독의 `claude -p`가 알린 API 환산 값이라 실제로 나간 돈은 0이고(결정 0003), 오픈 모델은 데스크탑 GTX 1660 SUPER 6GB에서 실행했습니다. 라이선스는 2026-12-09에 오픈 모델은 Hugging Face 모델 카드의 라이선스 칸에서, Claude는 [Anthropic Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms)에서, Gemini는 [Gemini API Additional Terms of Service](https://ai.google.dev/gemini-api/terms)에서 확인했습니다. Claude는 말풍선 글 읽기와 판정에 `claude-sonnet-5-5`를, 연구가 직접 부른 번역(제로샷 Claude, 웹코믹 번역)과 고쳐 쓰기에 `claude-opus-5-5`를 썼습니다. 운영 초안은 2026-10-08부터 `claude-opus-5-5`이고 2026-10-08 전에는 운영자의 Claude Code 설정을 따랐습니다(공개 README 「사용한 모델」 표). 경로 없이 적은 근거 파일은 `studies/translation-quality-evaluation/results/`에 있습니다.
 
 | 단계 | 견준 후보 | 측정값 | 비용 | 라이선스 | 강점과 약점 | 고른 안 | 근거 파일 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

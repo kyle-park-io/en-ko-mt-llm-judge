@@ -7,7 +7,7 @@
 
 ## 무엇을 측정했는가
 
-Pepper&Carrot에서 Claude 번역에 페이지 이미지를 넣은 효과가 다른 작품에서도 같은 방향인지 보려고, WIPO 웹툰 20페이지의 두 번역(텍스트만 준 `claude-text`, 영어판 페이지 이미지를 함께 준 `claude-image`)에 실험 B의 이미지 판정을 걸었습니다. 판정 모델은 claude-sonnet-5-5이고, WIPO 웹툰에는 이름 대응표가 없어 1회차 판정 지시문을 썼습니다. 합격은 주요(major)와 치명(critical) 오류가 없는 페이지입니다.
+Pepper&Carrot에서 Claude 번역에 페이지 이미지를 넣은 효과가 다른 작품에서도 같은 방향인지 보려고, WIPO 웹툰 20페이지의 두 번역(텍스트만 준 `claude-text`, 영어판 페이지 이미지를 함께 준 `claude-image`)에 실험 B의 이미지 판정을 걸었습니다. 판정 모델은 claude-sonnet-5-5이고, WIPO 웹툰에는 이름 대응표가 없어 1회차 판정 지시문을 썼습니다. 합격은 주요(major)와 중대(critical) 오류가 없는 페이지입니다.
 
 ## 결과
 

@@ -210,7 +210,7 @@ def main() -> None:
     passes = table_with(text, ["판정", "엔진", "통과율", "페이지당 오류 수 평균"])
     rows = sorted(((pct(r[2]), names[r[1]]) for r in passes if r[0] == "claude-r2"), reverse=True)
     hbar_chart(OUT / "pass-rate-by-engine.svg", "엔진마다 통과율",
-               "Claude 2회차 판정 모델이 이미지를 보고 주요와 치명 오류가 없다고 본 페이지 비율",
+               "Claude 2회차 판정 모델이 이미지를 보고 주요와 중대 오류가 없다고 본 페이지 비율",
                [(n, [(v, f"{v:.1f}%")]) for v, n in rows], ["통과율"], 100, [0, 25, 50, 75, 100],
                lambda t: f"{t:.0f}%", "통과율")
 
