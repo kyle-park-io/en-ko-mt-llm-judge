@@ -98,6 +98,7 @@ h2{font-size:20px;font-weight:700;margin:0 0 8px;display:flex;align-items:center
 @media (max-width:640px){.pagehead h2{font-size:24px}}
 .sitehead h1{margin:0;font-size:44px;line-height:1.2;font-weight:700;letter-spacing:-.02em}
 .sitehead .lede{margin:22px 0 0;font-size:19px;line-height:1.6;color:var(--on-surface-3);max-width:40em}
+.sitehead .lede+.lede{margin-top:12px}
 @media (max-width:640px){.sitehead h1{font-size:32px}.sitehead .lede{margin-top:26px;font-size:18px}}
 .overall{margin-top:20px;border-collapse:collapse;font-size:15px;width:100%}
 .overall thead th.n{width:13em}
@@ -286,7 +287,8 @@ dialog.full::backdrop{background:#000}
   </div></div>
 <section class="sitehead" aria-labelledby="h-site"><div class="wrap">
     <h1 id="h-site">그림을 봐야 보이는 번역 오류와 LLM 판정 모델</h1>
-    <p class="lede">판정 모델에게 페이지 그림을 함께 주면, 오류를 넣은 줄을 정확히 주요 오류 이상으로 표시한 페이지(보정 탐지율)가 22.5%에서 45.0%로 두 배가 됐습니다. 영어 웹코믹 Pepper&amp;Carrot 120페이지의 공식 한국어 번역에서 한 줄씩을 그림과 어긋나게 바꾸고, 판정 모델이 그 줄을 오류로 표시하는지 시험한 결과입니다.</p>
+    <p class="lede">판정 모델 Claude Sonnet 5.5는 페이지 그림을 함께 받았을 때, 공식 한국어 번역에서 그림과 맞지 않게 바꾼 대사를 두 배 많이 주요 오류로 잡았습니다. 120페이지 가운데 대사만 받았을 때는 27페이지, 그림을 함께 받았을 때는 54페이지였습니다.</p>
+      <p class="lede">영어 웹코믹 Pepper&amp;Carrot 120페이지마다 공식 번역의 대사 한 줄을 바꾸고, 판정 모델에게 대사만 주는 조건과 페이지 그림을 함께 주는 조건을 비교했습니다.</p>
 
   </div></section>
   <div class="pagenav"><div class="wrap"><nav class="thumbs" aria-label="페이지" id="thumbs" data-size-ok="페이지 그림 줄"></nav></div></div>
