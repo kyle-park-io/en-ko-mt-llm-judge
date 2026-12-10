@@ -4,7 +4,7 @@
 > 판정 모델: `claude-sonnet-5-5`(구독의 `claude -p`), 실험 A의 공식 번역 판정 360줄(120페이지 × 조건 3), 2회차 판정 360줄
 > 결과 파일: [`false-alarms.csv`](false-alarms.csv)(1회차 표본 30개와 두 판정자의 갈래), [`false-alarms-r2.csv`](false-alarms-r2.csv)(2회차 표본), [`summary.md`](summary.md)(우연 기준선과 보정 탐지율, `claude`와 `claude-r2` 줄)
 
-실험 A에서 판정 모델은 사람이 낸 공식 한국어 번역에도 페이지의 44.2\~53.3%에 주요 오류를 달았습니다. 공식 번역에 붙은 주요 오류가 진짜 번역 오류인지 확인한 결과입니다. 표본 30개 가운데 진짜 오류는 7개(23.3%)였습니다. 18개(60.0%)는 실험 A의 설정에서 나온 거짓양성이었습니다. 하나는 이름과 화폐를 한국 독자에 맞게 바꾼 현지화이고, 다른 하나는 영어와 한국어 항목의 번호가 어긋난 경우입니다. 두 거짓양성을 걷어 내도 “이미지를 보면 열화를 더 찾는다”는 실험 A의 결론은 그대로입니다. 공식 번역에서 이미 걸린 항목을 빼고 센 주요 오류 탐지율은 텍스트만 줄 때 29.2%, 이미지를 함께 줄 때 59.2%였습니다(McNemar b=4, c=40). 판정 지시문에 이름 대응표를 넣은 2회차(7절)는 공식 번역 거짓양성을 44.2\~53.3%에서 17.5\~21.7%로 줄였고, 보정 탐지율은 22.5% 대 45.0%로 이미지 효과가 그대로였습니다.
+실험 A에서 판정 모델은 사람이 낸 공식 한국어 번역에도 페이지의 44.2\~53.3%에 주요 오류를 달았습니다. 공식 번역에 붙은 주요 오류가 진짜 번역 오류인지 확인한 결과입니다. 표본 30개 가운데 진짜 오류는 7개(23.3%)였습니다. 18개(60.0%)는 실험 A의 설정에서 나온 거짓양성이었습니다. 하나는 이름과 화폐를 한국 독자에 맞게 바꾼 현지화이고, 다른 하나는 영어와 한국어 항목의 번호가 어긋난 경우입니다. 두 거짓양성을 걷어 내도 “이미지를 보면 열화를 더 찾는다”는 실험 A의 결론은 그대로입니다. 공식 번역에서 이미 걸린 항목을 빼고 센 주요 오류 탐지율은 텍스트만 줄 때 29.2%, 이미지를 함께 줄 때 59.2%였습니다(McNemar b=4, c=40). 판정 프롬프트에 이름 대응표를 넣은 2회차(7절)는 공식 번역 거짓양성을 44.2\~53.3%에서 17.5\~21.7%로 줄였고, 보정 탐지율은 22.5% 대 45.0%로 이미지 효과가 그대로였습니다.
 
 ## 1. 측정하는 법
 
@@ -46,14 +46,14 @@
 
 ## 3. 왜 이렇게 나왔는가
 
-- **현지화.** 판정 지시문(GEMBA-MQM, `src/translation_pipeline/grading.py`)은 정확성 갈래에 오역(mistranslation)을 두고, 현지화한 이름을 오류에서 빼라는 줄은 두지 않습니다. Pepper&Carrot 한국어판은 등장인물과 화폐 이름을 뜻으로 옮겼고, 판정 모델은 뜻으로 옮긴 이름을 오역으로 읽었습니다. 표본의 B 10개 가운데 6개가 이름입니다.
+- **현지화.** 판정 프롬프트(GEMBA-MQM, `src/translation_pipeline/grading.py`)은 정확성 갈래에 오역(mistranslation)을 두고, 현지화한 이름을 오류에서 빼라는 줄은 두지 않습니다. Pepper&Carrot 한국어판은 등장인물과 화폐 이름을 뜻으로 옮겼고, 판정 모델은 뜻으로 옮긴 이름을 오역으로 읽었습니다. 표본의 B 10개 가운데 6개가 이름입니다.
 - **항목 대응.** 실험 A는 번역자가 SVG 요소를 나누고 합친 탓에 영어와 한국어를 따로 번호 매겼습니다(계획서 5.4절). 표본의 C 8개는 모두 차례가 바뀌거나 항목 수가 다른 페이지에서, 같은 번호의 영어와 견준 것으로 읽히는 오류였습니다.
 - **열화 탐지에는 덜 걸립니다.** 현지화와 항목 대응은 열화 전후에 같이 있습니다. 그래서 절대 비율은 부풀지만, 같은 페이지를 짝지어 견주는 McNemar 검정의 텍스트와 이미지 차이는 보정 뒤에도 남았습니다.
 
 ## 4. 확인 결과로 바뀌는 것
 
 - 실험 A의 주 지표는 주요 이상 기준의 보정 탐지율로 씁니다. README와 글에 쓰는 숫자는 보정 탐지율이고, 보정 전 숫자는 함께 적되 우연 기준선을 붙입니다. 보정 탐지율은 본 시험 결과를 본 뒤 정했고, 계획서 10절에 그렇게 적었습니다.
-- 판정 지시문에 이름 대응표와 두 줄을 더한 2회차를 같은 날 실행했습니다. 결과는 7절에 있고, 1회차의 숫자는 바꾸지 않았습니다.
+- 판정 프롬프트에 이름 대응표와 두 줄을 더한 2회차를 같은 날 실행했습니다. 결과는 7절에 있고, 1회차의 숫자는 바꾸지 않았습니다.
 - 공식 번역에서 찾은 진짜 오류는 Pepper&Carrot 번역 저장소에 알릴 거리입니다. 밖으로 보내는 일이라, 2026-12-04 요청자가 고른 대로 5d 단계에서 공개 리포지토리, 글과 함께 묻습니다(텍스트 연구 계획서 8절 5d 줄).
 
 ## 5. 확인하지 못한 것
@@ -111,17 +111,17 @@ uv run python studies/comic-image-translation/summarize.py
 | 거짓양성 | false positive(FP) | [Google 머신러닝 단기집중과정 한국어판 「거짓양성」](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ko)(2026-12-06 확인). 2026-12-04에는 보안 분야 원문(Check Point 한국어판)의 '오탐'으로 썼습니다 |
 | 현지화 | localization | [Apple 개발자 한국어판](https://developer.apple.com/kr/localization/), writing-guides 용어집 |
 | 평가자 간 일치도 | inter-rater agreement | [KoreaScience 논문 제목](https://www.koreascience.or.kr/article/JAKO201624238397065.page?lang=ko), writing-guides 용어집 |
-| 우연 기준선 | chance baseline | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 공식 번역에서 같은 항목이 걸린 비율이라는 뜻을 1절에 풀어 썼습니다 |
-| 보정 탐지율 | corrected detection rate | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 우연 기준선에 든 페이지를 뺀 탐지율이라는 뜻을 1절에 풀어 썼습니다 |
-| 보정 전 탐지율 | uncorrected detection rate | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 우연 기준선을 빼지 않은 실험 A의 탐지율입니다 |
+| 우연 기준선 | chance baseline | 출처 없음. 찾지 못함: 2026-12-04 writing-guides 용어집, 2026-12-10 [Google 머신러닝 용어집 한국어판](https://developers.google.com/machine-learning/glossary?hl=ko)(“기준선”, “우연” 0건). 공식 번역에서 같은 항목이 걸린 비율이라는 뜻을 1절에 풀어 썼습니다 |
+| 보정 탐지율 | corrected detection rate | 출처 없음. 찾지 못함: 2026-12-04 writing-guides 용어집, 2026-12-10 [Google 머신러닝 용어집 한국어판](https://developers.google.com/machine-learning/glossary?hl=ko). 보고서 용어 표(`docs/public-release/sources.md`)와 같은 낱말입니다. 우연 기준선에 든 페이지를 뺀 탐지율이라는 뜻을 1절에 풀어 썼습니다 |
+| 보정 전 탐지율 | uncorrected detection rate | 출처 없음. 찾지 못함: 2026-12-04 writing-guides 용어집, 2026-12-10 [Google 머신러닝 용어집 한국어판](https://developers.google.com/machine-learning/glossary?hl=ko). 우연 기준선을 빼지 않은 실험 A의 탐지율입니다 |
 | 공식 번역 거짓양성률 | false-positive rate on the official translation | [Google 머신러닝 단기집중과정 한국어판 「거짓양성률」](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ko)(2026-12-06 확인). 2026-12-04에는 한국어 원문을 찾지 못해 '오탐률'로 썼습니다. 본문에서는 공식 번역에 주요 오류가 하나라도 붙은 페이지 비율입니다 |
-| 진짜 오류 | true error | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 1절 A 갈래의 정의를 따릅니다 |
-| 항목 대응 차이 | item misalignment | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 1절 C 갈래의 정의를 따릅니다 |
-| 심각도 과대 | severity overestimation | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 1절 D 갈래의 정의를 따릅니다 |
+| 진짜 오류 | true error | 출처 없음. 찾지 못함: 2026-12-04 writing-guides 용어집, 2026-12-10 [Google 머신러닝 용어집 한국어판](https://developers.google.com/machine-learning/glossary?hl=ko)(“실제 오류” 0건, 가까운 “참양성”은 예측 하나를 세는 낱말이라 쓰지 않음). 1절 A 갈래의 정의를 따릅니다 |
+| 항목 대응 차이 | item misalignment | 출처 없음. 찾지 못함: 2026-12-04 writing-guides 용어집, 2026-12-10 [Google 머신러닝 용어집 한국어판](https://developers.google.com/machine-learning/glossary?hl=ko). 1절 C 갈래의 정의를 따릅니다 |
+| 심각도 과대 | severity overestimation | 출처 없음. 찾지 못함: 2026-12-04 writing-guides 용어집, 2026-12-10 [Google 머신러닝 용어집 한국어판](https://developers.google.com/machine-learning/glossary?hl=ko)(“심각도” 0건). 1절 D 갈래의 정의를 따릅니다 |
 | 빈 이미지 | blank image | Kimura and Suzuki(WMT 2026)의 IAJ-blank 조건. 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 같은 크기의 흰 이미지입니다 |
-| 판정 지시문 | judge prompt | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). GEMBA-MQM 지시문(`grading.py`)을 가리킵니다 |
-| 판정 답 | judge reply | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 판정 모델이 돌려준 JSON 답입니다 |
-| 갈래 비율 구간 | proportion confidence interval | 출처 없음. 한국어 원문을 찾지 못했습니다(찾아본 곳: writing-guides 용어집, 2026-12-04). 갈래마다 비율의 95% Wilson 구간입니다 |
+| 판정 프롬프트 | judge prompt | [Claude 문서 한국어판 「시스템 프롬프트」](https://platform.claude.com/docs/ko/build-with-claude/prompt-engineering/system-prompts)(2026-12-09 확인, 보고서 용어 표와 같은 출처). GEMBA-MQM 지시문(`grading.py`)을 가리킵니다 |
+| 판정 답 | judge reply | 출처 없음. 찾지 못함: 2026-12-04 writing-guides 용어집, 2026-12-10 [Google 머신러닝 용어집 한국어판](https://developers.google.com/machine-learning/glossary?hl=ko). 판정 모델이 돌려준 JSON 답입니다 |
+| 갈래 비율 구간 | proportion confidence interval | [KoreaScience 논문](https://koreascience.kr/article/JAKO200508824116002.page)의 한국어 키워드 “Wilson 신뢰구간”(2026-12-09 확인). 갈래마다 비율의 95% Wilson 신뢰구간입니다 |
 
 ## 근거
 
@@ -130,4 +130,4 @@ uv run python studies/comic-image-translation/summarize.py
 - 판정 답과 결과: `results/judge-detection.csv`, `results/judge-detection-r2.csv`, `.work/comic/outputs/judge/`(git 밖), `false-alarms.csv`, `false-alarms-r2.csv`
 - 갈래 비율 구간: Wilson 점수 구간(`summarize.py`의 `wilson`)
 - 일치도: Cohen's kappa, [Cohen 1960](https://doi.org/10.1177/001316446002000104)
-- 판정 지시문: GEMBA-MQM(`src/translation_pipeline/grading.py`)
+- 판정 프롬프트: GEMBA-MQM(`src/translation_pipeline/grading.py`)
