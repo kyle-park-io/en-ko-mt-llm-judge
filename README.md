@@ -5,7 +5,7 @@
 This repository holds two studies that test whether English-to-Korean machine translation can be evaluated with an LLM judge, an LLM that marks translation errors. They cover Korean drafts of social posts from a translation pipeline that the author built and ran for the Korean team of Mantle (an Ethereum layer-2 network), and webcomic pages that have an official Korean edition and page art. The webcomic study was also measured again with the translation direction reversed, from Korean to English.
 
 - [Technical report (PDF, v1.0)](en-ko-mt-llm-judge-technical-report.ko.pdf): in Korean
-- [Results viewer](https://kyle-park-io.github.io/en-ko-mt-llm-judge/): figure, judge results and engine translations for each of the 120 webcomic pages
+- [Results viewer](https://kyle-park-io.github.io/en-ko-mt-llm-judge/): figure, engine translations and judge results for each of the 120 webcomic pages
 - [Datasheet](docs/datasheet.md): where the data comes from and its licenses
 
 ## Main findings
@@ -78,7 +78,7 @@ Sources: [`engine-comparison.md`](studies/translation-quality-evaluation/results
 
 The pages are 120 drawn evenly across episodes from the 177 pages that have text in both languages, credit pages excluded (section 2 of the [datasheet](docs/datasheet.md)). The rounds are versions of the judge prompt: round 1 has no name map, round 2 includes the same episode's reference name map, and round 3 leaves it out. The round-2 column is one judge run with the 95% Wilson interval in parentheses; the round-3 column is the range of three runs on 2026-12-08.
 
-To see each page's English art, the judge results on the degraded translation, the lines with every engine's translation and the automatic scores on one screen, open the [results viewer](https://kyle-park-io.github.io/en-ko-mt-llm-judge/). The code that builds it is in `studies/comic-image-translation/viewer/`.
+To see each page's English art, the lines with every engine's translation, the automatic scores and the judge results on the degraded translation on one screen, open the [results viewer](https://kyle-park-io.github.io/en-ko-mt-llm-judge/). The code that builds it is in `studies/comic-image-translation/viewer/`.
 
 | Engine and input | Pages | Round-2 judge pass rate | Round-3 judge, three runs | chrF |
 | --- | --- | --- | --- | --- |
