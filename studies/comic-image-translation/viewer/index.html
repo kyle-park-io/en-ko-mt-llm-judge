@@ -346,9 +346,9 @@ function render(){
   const engineRows=k=>meta.engines.filter(([e])=>p.engines[e]).map(([e,name])=>`<dt><span class="dot" style="background:var(${ENGINE_COLOR[e]})" aria-hidden="true"></span>${esc(name)} ${q(e,name)}</dt><dd data-copy-skip>${esc(p.engines[e].korean[k]??'')}</dd>`).join('');
   const enLine=(en,k,rows)=>`<article class="line" id="line-${k+1}" data-line="${k+1}"><div class="src"><button class="srcnum" data-line="${k+1}" aria-label="그림에서 ${k+1}번 말풍선 보기"><span class="num">${k+1}</span></button><p lang="en" data-copy-skip>${esc(en)}</p></div><dl class="tr">${rows}</dl></article>`;
   if(p.paired===false){
-    document.getElementById('lines').innerHTML=`<p class="sublead">이 페이지의 한국어판은 말풍선을 영어판과 다르게 나누거나 합쳐, 영어 대사와 공식 번역을 한 줄씩 짝지을 수 없습니다.</p>`
+    document.getElementById('lines').innerHTML=`<p class="sublead">이 페이지는 한국어판이 말풍선을 영어판과 다르게 나누거나 합쳐서, 영어 대사와 공식 번역을 따로 보여 줍니다.</p>`
       +`<h3>영어판 대사와 엔진 번역</h3><div class="lines">${p.english.map((en,k)=>enLine(en,k,engineRows(k))).join('')}</div>`
-      +`<h3>공식 번역</h3><p class="sublead">한국어판의 읽는 차례입니다. 판정 결과의 대사 번호는 이 목록의 번호입니다.</p><ol class="kolist">${p.official.map((ko,k)=>{const m=k+1;
+      +`<h3>공식 번역</h3><p class="sublead">번호는 한국어판의 읽는 차례라 그림의 주황 번호와 다릅니다. 판정 결과의 대사 번호는 이 목록의 번호입니다.</p><ol class="kolist">${p.official.map((ko,k)=>{const m=k+1;
         return `<li class="kol" id="ko-${m}" data-ko="${m}"><div class="src"><span class="num ko" aria-hidden="true">${m}</span><p data-copy-skip>${esc(ko)}</p></div>${m===d.item?`<dl class="tr">${injected(k,m)}</dl>`:''}</li>`}).join('')}</ol>`;
   }else{
     document.getElementById('lines').innerHTML=`<div class="lines">${p.english.map((en,k)=>{const m=k+1;

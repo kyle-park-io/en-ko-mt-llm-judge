@@ -4,7 +4,7 @@
 > 날짜: 2026-12-09
 > 계획: `../PLAN.md` 8절 5b 행, `../../../docs/program/PLAN.md` 4절 D3
 
-모델과 서비스 결정 표는 웹툰 번역 흐름의 단계마다 견준 모델과 서비스, 측정값, 비용, 라이선스, 고른 안을 한 줄로 모은 것입니다. 받는 사람은 공개 리포지토리 README의 결과 표에서 넘어온 서류 심사자와 1차 면접관이고, 두 사람은 결정 표에서 결정마다 무엇을 견줬고 어느 안을 왜 골랐는지를 찾습니다. 꼴은 [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/)의 Alternatives considered이고, 칸은 연구 계획 8절 5b 행이 정한 다섯(견준 후보, 측정값, 비용, 라이선스, 강점과 약점)에 고른 안과 근거 파일을 더했습니다. 숫자는 결정 표에 새로 쓰지 않고 근거 파일의 값을 옮깁니다.
+모델과 서비스 결정 표는 웹툰 번역 흐름의 단계마다 견준 모델과 서비스, 측정값, 비용, 라이선스, 고른 안을 한 줄로 모은 것입니다. 결정마다 무엇을 견줬고 어느 안을 왜 골랐는지가 한 행에 있습니다. 꼴은 [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/)의 Alternatives considered이고, 칸은 연구 계획 8절 5b 행이 정한 다섯(견준 후보, 측정값, 비용, 라이선스, 강점과 약점)에 고른 안과 근거 파일을 더했습니다. 숫자는 결정 표에 새로 쓰지 않고 근거 파일의 값을 옮깁니다.
 
 ## 칸 이름(안)
 
