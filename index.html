@@ -378,7 +378,7 @@ function render(){
   const jm=meta.judge.match(/^(.*)\((.*)\)$/)||[null,meta.judge,''];
   const ref=p.paired===false?koref:numref;
   const nEng=Object.values(p.engines||{}).filter(e=>e&&e.korean).length;
-  document.getElementById('lines-lead').textContent=`번역 엔진 ${nEng}개가 영어 대사를 옮긴 번역을 공식 한국어 번역과 나란히 둡니다. 「자동 평가 점수」는 엔진 번역이 공식 번역과 얼마나 같은지 계산한 값이고, 판정 모델은 쓰지 않았습니다.${p.degradation?" '오류를 넣은 번역' 줄은 엔진이 번역한 것이 아니라, 아래 「오류를 넣은 번역을 판정한 결과」의 시험에 쓰려고 공식 번역을 고친 줄입니다.":''}`;
+  document.getElementById('lines-lead').textContent=`번역 엔진 ${nEng}개가 영어 대사를 옮긴 번역을 공식 한국어 번역과 나란히 둡니다. '자동 평가 점수'는 엔진 번역이 공식 번역과 얼마나 같은지 계산한 값이고, 판정 모델은 쓰지 않았습니다.${p.degradation?" '오류를 넣은 번역' 줄은 엔진이 번역한 것이 아니라, 아래 '오류를 넣은 번역을 판정한 결과'의 시험에 쓰려고 공식 번역을 고친 줄입니다.":''}`;
   document.getElementById('judge-lead').innerHTML=`엔진 번역과 상관없는 시험입니다. 공식 번역의 대사 한 줄을 그림과 어긋나게 일부러 고친 뒤, 판정 모델 Claude Sonnet 5.5가 그 줄을 오류로 짚는지 셌습니다. 이 페이지는 ${p.paired===false?'한국어판 차례로 ':''}${d.item}번 대사를 그림과 어긋나게 고쳤습니다. ${esc(d.why_ko||'')}`;
   document.getElementById('judge-facts').innerHTML=`<dt>바꾼 대사</dt><dd>${ref(d.item)}</dd><dt>판정 모델</dt><dd data-copy-skip><span>${esc(jm[1])}</span>${jm[2]?`<span class="mid">${esc(jm[2])}</span>`:''}</dd><dt>판정 프롬프트</dt><dd data-copy-skip>${esc(meta.judge_prompt||'')}</dd>`;
   document.getElementById('judge').innerHTML=meta.conditions.map(([k])=>{const j=p.judge[k]||{};const hit=j.detected==='1';
