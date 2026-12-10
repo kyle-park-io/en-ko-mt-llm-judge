@@ -91,14 +91,15 @@ main .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40
 @media (hover:none),(max-width:900px){.lens{display:none}}
 
 h2{font-size:17px;font-weight:700;margin:0 0 4px;display:flex;align-items:center;gap:6px}
-.lead{margin:0 0 12px;font-size:15px;color:var(--on-surface-2);max-width:68ch}
+.lead{margin:0 0 12px;font-size:15px;color:var(--on-surface-2);max-width:40em}
+.tr.pair{padding-left:0;margin:0 0 16px}
 .sitehead .wrap{padding-top:24px;padding-bottom:24px}
 .pagehead h2{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 6px;font-weight:700}
 @media (max-width:640px){.pagehead h2{font-size:24px}}
 .sitehead h1{margin:0;font-size:44px;line-height:1.2;font-weight:700;letter-spacing:-.02em}
-.sitehead .lede{margin:22px 0 0;font-size:19px;line-height:1.6;color:var(--on-surface-2);max-width:713px}
+.sitehead .lede{margin:22px 0 0;font-size:19px;line-height:1.6;color:var(--on-surface-2);max-width:40em}
 @media (max-width:640px){.sitehead h1{font-size:32px}.sitehead .lede{margin-top:26px;font-size:18px}}
-.overall{margin-top:20px;border-collapse:collapse;font-size:15px;width:100%;max-width:760px}
+.overall{margin-top:20px;border-collapse:collapse;font-size:15px;width:100%;max-width:40em}
 .overall thead th.n{width:13em}
 @media (max-width:640px){.overall thead th.n{width:auto;white-space:normal}}
 .overall caption{text-align:left;font-weight:600;font-size:15px;padding-bottom:8px}
@@ -109,11 +110,16 @@ h2{font-size:17px;font-weight:700;margin:0 0 4px;display:flex;align-items:center
 .overall td.n{font-size:17px;font-weight:600}
 .overall .cnt{display:block;font-size:13px;font-weight:400;color:var(--on-surface-3)}
 .overall .key .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--primary);margin-right:8px;vertical-align:middle}
-.overall-sec{grid-column:1/-1;margin-top:32px;padding-top:32px;border-top:1px solid var(--neutral-6)}
-.method{margin:20px 0 0;font-size:14px;line-height:1.6;color:var(--on-surface-3);max-width:68ch}
+main .wrap.overall-wrap{display:block;padding-top:0}
+.overall-sec{margin-top:0;padding-top:32px;border-top:1px solid var(--neutral-6)}
+.sev{margin:20px 0 0;max-width:40em;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;font-size:15px;line-height:1.6}
+.sev dt{font-weight:600}
+.sev dd{margin:0;color:var(--on-surface-2)}
+.sev-lead{margin:20px 0 0;font-size:15px;line-height:1.6;color:var(--on-surface-2);max-width:40em}
+.method{margin:20px 0 0;font-size:15px;line-height:1.6;color:var(--on-surface-2);max-width:40em}
 @media (max-width:640px){.overall{font-size:14px}.overall th,.overall td{padding:8px 6px}.overall td.n{font-size:15px}}
 .kdef{display:block;font-size:13px;color:var(--on-surface-3)}
-section+section{margin-top:40px}
+section+section{margin-top:32px;padding-top:32px;border-top:1px solid var(--neutral-6)}
 
 /* ? buttons and the shared tooltip (APG tooltip pattern, WCAG 1.4.13) */
 .q{width:44px;height:44px;margin:-12px -12px -12px -12px;font:400 13px/1 Pretendard;border:0;background:none;padding:0;cursor:help;display:inline-grid;place-items:center;flex:none;vertical-align:middle}
@@ -150,6 +156,9 @@ section+section{margin-top:40px}
 .lines{border-top:1px solid var(--neutral-6)}
 .line{position:relative;margin:0 -12px;padding:20px 12px 18px;border-radius:var(--rounded-overlay);scroll-margin-top:16px;transition:background var(--motion)}
 .line::after{content:"";position:absolute;left:12px;right:12px;bottom:0;border-bottom:1px solid var(--neutral-6)}
+.line:last-child::after{display:none}
+.judge tr:last-child td{border-bottom:0}
+#scores tr:last-child td{border-bottom:0}
 .line.on{background:var(--neutral-2)}
 .src{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
 .srcnum{width:44px;height:44px;font:400 13px/1 Pretendard;margin:-11px -11px -11px -11px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;flex:none}
@@ -259,8 +268,8 @@ dialog.full::backdrop{background:#000}
     <div class="right"><nav aria-label="탐색 메뉴"><a href="#h-overall">전체 결과와 시험 방법</a><a href="https://github.com/kyle-park-io/en-ko-mt-llm-judge">GitHub 리포지토리</a><a href="https://github.com/kyle-park-io/en-ko-mt-llm-judge/blob/main/docs/datasheet.md">데이터 출처와 라이선스</a></nav></div>
   </div></div>
 <section class="sitehead" aria-labelledby="h-site"><div class="wrap">
-    <h1 id="h-site">그림을 봐야 보이는 번역 오류를 판정 모델이 잡는가</h1>
-    <p class="lede">영어 웹코믹 Pepper&amp;Carrot 120페이지의 공식 한국어 번역에서 한 줄씩을 그림과 어긋나게 고치고, 판정 모델이 그 줄을 오류로 짚는지 시험했습니다. 페이지 그림을 함께 주면 엄격한 기준으로 짚은 페이지가 22.5%에서 45.0%로 두 배가 됐습니다.</p>
+    <h1 id="h-site">그림을 봐야 보이는 번역 오류와 LLM 판정 모델</h1>
+    <p class="lede">판정 모델에게 페이지 그림을 함께 주면, 그림과 어긋난 번역 오류를 표시한 페이지가 22.5%에서 45.0%로 두 배가 됩니다. 영어 웹코믹 Pepper&amp;Carrot 120페이지의 공식 한국어 번역에서 한 줄씩을 그림과 어긋나게 바꾸고, 판정 모델이 그 줄을 오류로 표시하는지 시험합니다.</p>
 
   </div></section>
   <div class="pagenav"><div class="wrap"><nav class="thumbs" aria-label="페이지" id="thumbs" data-size-ok="페이지 그림 줄"></nav></div></div>
@@ -278,13 +287,14 @@ dialog.full::backdrop{background:#000}
   </figure>
   <div>
     <section aria-labelledby="h-lines">
-      <h2 id="h-lines">대사와 번역</h2>
+      <h2 id="h-lines">원문과 번역</h2>
       <p class="lead" id="lines-lead"></p>
       <div id="lines"></div>
     </section>
     <section aria-labelledby="h-judge">
       <h2 id="h-judge">오류를 넣은 번역을 판정한 결과</h2>
       <p class="lead" id="judge-lead"></p>
+      <dl class="tr pair" id="judge-pair"></dl>
       <dl class="facts" id="judge-facts"></dl>
       <table class="judge"><thead><tr><th>판정 조건</th><th>결과</th><th>오류로 표시한 대사</th></tr></thead><tbody id="judge"></tbody></table>
     </section>
@@ -296,16 +306,19 @@ dialog.full::backdrop{background:#000}
       <p class="tnote">COMET 모델 <a href="https://huggingface.co/Unbabel/wmt22-comet-da">Unbabel/wmt22-comet-da</a></p>
     </section>
   </div>
+</div><div class="wrap overall-wrap">
     <section class="overall-sec" aria-labelledby="h-overall">
       <h2 id="h-overall">120페이지 전체 결과와 시험 방법</h2>
     <table class="overall">
-      <thead><tr><th scope="col">판정 조건</th><th scope="col" class="n">심각도와 상관없이 짚은 페이지</th><th scope="col" class="n">엄격한 기준으로 짚은 페이지</th></tr></thead>
+      <thead><tr><th scope="col">판정 조건</th><th scope="col" class="n">심각도와 상관없이 표시한 페이지</th><th scope="col" class="n">엄격한 기준으로 표시한 페이지</th></tr></thead>
       <tbody>
         <tr><th scope="row">대사만 보고 판정</th><td class="n">74.2%<span class="cnt">89/120</span></td><td class="n">22.5%<span class="cnt">27/120</span></td></tr>
         <tr><th scope="row">페이지 그림과 함께 판정</th><td class="n">88.3%<span class="cnt">106/120</span></td><td class="n key"><span class="dot" aria-hidden="true"></span>45.0%<span class="cnt">54/120</span></td></tr>
         <tr><th scope="row">빈 그림과 함께 판정</th><td class="n">70.8%<span class="cnt">85/120</span></td><td class="n">20.0%<span class="cnt">24/120</span></td></tr>
       </tbody></table>
-    <p class="method">엄격한 기준은 고친 줄을 주요 오류 이상으로 매기고, 고치지 않은 공식 번역의 같은 줄은 짚지 않은 페이지만 셉니다. 고친 번역은 Claude Opus 5.5(claude-opus-5-5)에게 영어 대사만 읽으면 맞는 번역으로 보이되 그림과는 어긋나게 한 줄을 바꾸라고 지시해 만들었습니다. 지시를 지켰는지는 사람이 확인하지 않았고, 확인 모델(4비트 Qwen3-VL-4B)이 답을 낸 113건 가운데 지시대로 만들어졌다고 확인된 것은 0건이었습니다. 빈 그림은 그림이 있다는 사실만으로 결과가 바뀌는지 가르려고 넣은 조건입니다.</p>
+    <p class="sev-lead">판정 모델은 찾은 오류마다 심각도를 세 등급 가운데 하나로 매깁니다(GEMBA-MQM 프롬프트의 정의).</p>
+    <dl class="sev"><dt>중대 오류</dt><dd>글을 이해하지 못하게 하는 오류</dd><dt>주요 오류</dt><dd>흐름은 끊지만 하려는 말은 이해되는 오류</dd><dt>경미한 오류</dt><dd>오류이지만 흐름과 이해를 해치지 않는 오류</dd></dl>
+    <p class="method">엄격한 기준은 바꾼 줄을 주요 오류나 중대 오류로 표시하고, 바꾸지 않은 공식 번역의 같은 줄은 표시하지 않은 페이지입니다. 바꾼 번역은 Claude Opus 5.5(claude-opus-5-5)에게 영어 대사만 읽으면 맞는 번역으로 보이되 그림과는 어긋나게 한 줄을 바꾸라고 지시해 만듭니다. 지시를 지켰는지는 사람이 확인하지 않으며, 확인 모델(4비트 Qwen3-VL-4B)이 답을 낸 113건 가운데 지시대로 만들어졌다고 확인된 것은 0건입니다. 빈 그림은 그림이 있다는 사실만으로 결과가 바뀌는지 가르려고 넣은 조건입니다.</p>
     </section>
 </div></main>
 <footer><div class="wrap" id="credit"></div></footer>
@@ -322,15 +335,17 @@ const ICON={zin:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path 
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
 const ENGINE_COLOR={'claude-text':'--e-claude-text','claude-image':'--e-claude-image','qwen-image':'--e-qwen-image','opus-mt':'--e-opus-mt'};
 const TIPS={
-  inj:'공식 번역의 대사 한 줄을 그림과 어긋나게 일부러 고친 번역입니다. 판정 모델이 그 줄을 오류로 잡는지 시험합니다.',
-  ref:'Pepper&Carrot 공식 한국어판의 번역입니다. 자동 평가 점수는 이 번역을 정답으로 계산합니다.',
-  text:'판정 모델에 원문 대사와 번역 글만 주었습니다.',
-  image:'판정 모델에 원문 대사, 번역과 함께 페이지 그림을 주었습니다.',
-  blank:'그림 대신 같은 크기의 빈 그림을 주었습니다. 판정이 달라진 것이 그림의 내용 때문인지, 그림을 넣은 것 자체 때문인지 가르는 조건입니다.',
-  chrf:'번역과 공식 번역이 글자 단위로 얼마나 겹치는지 0에서 100으로 잰 점수입니다. 높을수록 공식 번역에 가깝습니다.',
-  'claude-text':'대사 글만 주고 Claude가 번역했습니다.',
-  'claude-image':'페이지 그림과 대사를 함께 주고 Claude가 번역했습니다.',
-  'qwen-image':'오픈 모델 Qwen3-VL-4B를 4비트로 줄여, 페이지 그림과 함께 번역했습니다.',
+  inj:'공식 번역의 대사 한 줄을 그림과 어긋나게 일부러 바꾼 번역입니다. 판정 모델이 그 줄을 오류로 표시하는지 시험합니다.',
+  judge:'번역을 하지 않고, 받은 번역에서 오류를 찾아 심각도를 매기는 모델입니다.',
+  prompt:'판정 모델에게 주는 지시문입니다. GEMBA-MQM 프롬프트에 공식 한국어판의 이름 대응표를 넣습니다.',
+  ref:'Pepper&Carrot 공식 한국어판의 번역입니다. 자동 평가 점수는 이 번역을 참조 번역으로 삼아 계산합니다.',
+  text:'판정 모델에 원문 대사와 번역 글만 줍니다.',
+  image:'판정 모델에 원문 대사, 번역과 함께 페이지 그림을 줍니다.',
+  blank:'그림 대신 같은 크기의 빈 그림을 줍니다. 판정이 달라진 것이 그림의 내용 때문인지, 그림을 넣은 것 자체 때문인지 가르는 조건입니다.',
+  chrf:'번역과 공식 번역이 글자 단위로 겹치는 정도를 0에서 100으로 계산한 점수입니다. 높을수록 공식 번역에 가깝습니다.',
+  'claude-text':'대사 글만 주고 Claude가 번역합니다.',
+  'claude-image':'페이지 그림과 대사를 함께 주고 Claude가 번역합니다.',
+  'qwen-image':'오픈 모델 Qwen3-VL-4B를 4비트로 줄여, 페이지 그림과 함께 번역합니다.',
   'opus-mt':'영어에서 한국어로 옮기는 번역 전용 오픈 모델(OPUS-MT)입니다.',
   comet:'사람 평가로 학습한 모델이 원문, 번역, 공식 번역을 함께 읽고 매긴 점수입니다. 높을수록 공식 번역에 가깝습니다.'
 };
@@ -378,25 +393,26 @@ function render(){
   const jm=meta.judge.match(/^(.*)\((.*)\)$/)||[null,meta.judge,''];
   const ref=p.paired===false?koref:numref;
   const nEng=Object.values(p.engines||{}).filter(e=>e&&e.korean).length;
-  document.getElementById('lines-lead').textContent=`번역 엔진 ${nEng}개가 영어 대사를 옮긴 번역을 공식 한국어 번역과 나란히 둡니다. '자동 평가 점수'는 엔진 번역이 공식 번역과 얼마나 같은지 계산한 값이고, 판정 모델은 쓰지 않았습니다.${p.degradation?" '오류를 넣은 번역' 줄은 엔진이 번역한 것이 아니라, 아래 '오류를 넣은 번역을 판정한 결과'의 시험에 쓰려고 공식 번역을 고친 줄입니다.":''}`;
-  document.getElementById('judge-lead').innerHTML=`엔진 번역과 상관없는 시험입니다. 공식 번역의 대사 한 줄을 그림과 어긋나게 일부러 고친 뒤, 판정 모델 Claude Sonnet 5.5가 그 줄을 오류로 짚는지 셌습니다. 이 페이지는 ${p.paired===false?'한국어판 차례로 ':''}${d.item}번 대사를 그림과 어긋나게 고쳤습니다. ${esc(d.why_ko||'')}`;
-  document.getElementById('judge-facts').innerHTML=`<dt>바꾼 대사</dt><dd>${ref(d.item)}</dd><dt>판정 모델</dt><dd data-copy-skip><span>${esc(jm[1])}</span>${jm[2]?`<span class="mid">${esc(jm[2])}</span>`:''}</dd><dt>판정 프롬프트</dt><dd data-copy-skip>${esc(meta.judge_prompt||'')}</dd>`;
+  document.getElementById('lines-lead').textContent=`영어 원문과 공식 한국어 번역, 번역 엔진 ${nEng}개의 번역을 함께 표시합니다. '자동 평가 점수'는 공식 번역을 참조 번역으로 삼아 유사성을 계산한 점수이며, 판정 모델은 사용하지 않습니다.`;
+  document.getElementById('judge-lead').textContent='엔진 번역과 별개로 판정 모델을 시험한 결과입니다. 공식 번역의 대사 한 줄을 그림과 어긋나게 바꾸고, 판정 모델 Claude Sonnet 5.5가 그 줄을 오류로 표시하는지 확인합니다.';
+  document.getElementById('judge-facts').innerHTML=`<dt>바꾼 대사</dt><dd>${ref(d.item)}</dd><dt>판정 모델 ${q('judge','판정 모델')}</dt><dd data-copy-skip><span>${esc(jm[1])}</span>${jm[2]?`<span class="mid">${esc(jm[2])}</span>`:''}</dd><dt>판정 프롬프트 ${q('prompt','판정 프롬프트')}</dt><dd data-copy-skip>${esc(meta.judge_prompt||'')}</dd>`;
   document.getElementById('judge').innerHTML=meta.conditions.map(([k])=>{const j=p.judge[k]||{};const hit=j.detected==='1';
     const fl=(j.flagged||'').split(' ').filter(Boolean),flags=fl.length?fl.map(ref).join(''):'없음';
     const tag=hit?`<span class="stag stag-success">${STAG.ok}감지됨</span>`:`<span class="stag stag-danger">${STAG.bad}감지되지 않음</span>`;
     return `<tr><td>${COND[k]} ${q(k,COND[k])}</td><td>${tag}<div class="flags flags-m">오류로 표시한 대사 ${flags}</div></td><td><div class="flags">${flags}</div></td></tr>`}).join('');
   const KIND_DEF={'화자와 청자':'누가 말하는지, 누구에게 말하는지, 높임말을 바꾼 오류','지시 대상':'그림 속 물건이나 인물을 다른 것으로 옮긴 오류','말투':'표정이나 장면과 맞지 않는 말투로 옮긴 오류','행동과 상태':'그림 속 동작이나 상태와 맞지 않게 옮긴 오류'};
   const injected=(k,m)=>`<dt>오류를 넣은 번역 ${q('inj','오류를 넣은 번역')}</dt><dd data-copy-skip>${diff(p.official[k],d.korean[k])}</dd><dd class="smsg-cell"><div class="smsg is-danger">${ICON_INFO}<p class="smsg-title">오류를 넣은 이유</p><dl><dt>오류 유형</dt><dd data-copy-skip>${esc(meta.kinds[d.kind])}<span class="kdef">${esc(KIND_DEF[meta.kinds[d.kind]]||'')}</span></dd><dt>어긋나는 이유</dt><dd data-copy-skip>${quoteSeg(d.why_ko,p.official[k],d.korean[k])} <button class="more" data-en="${m}" aria-expanded="false">원문 보기</button><p class="en-why" id="en-why-${m}" lang="en" hidden>${esc(d.why)}</p></dd></dl></div></dd>`;
+  document.getElementById('judge-pair').innerHTML=`<dt class="ref">공식 번역 ${q('ref','공식 번역')}</dt><dd class="ref" data-copy-skip>${esc(p.official[d.item-1])}</dd>`+injected(d.item-1,d.item);
   const engineRows=k=>meta.engines.filter(([e])=>p.engines[e]).map(([e,name])=>`<dt><span class="dot" style="background:var(${ENGINE_COLOR[e]})" aria-hidden="true"></span>${esc(name)} ${q(e,name)}</dt><dd data-copy-skip>${esc(p.engines[e].korean[k]??'')}</dd>`).join('');
   const enLine=(en,k,rows)=>`<article class="line" id="line-${k+1}" data-line="${k+1}"><div class="src"><button class="srcnum" data-line="${k+1}" aria-label="그림에서 ${k+1}번 말풍선 보기"><span class="num">${k+1}</span></button><p lang="en" data-copy-skip>${esc(en)}</p></div><dl class="tr">${rows}</dl></article>`;
   if(p.paired===false){
-    document.getElementById('lines').innerHTML=`<p class="sublead">${p.english.length!==p.official.length?`영어판은 대사 ${p.english.length}줄, 한국어판은 ${p.official.length}줄이라 영어 대사와 공식 번역을 따로 보여 줍니다.`:`영어판과 한국어판의 대사 수(${p.english.length}줄)는 같지만 한국어판의 말풍선 차례가 달라 영어 대사와 공식 번역을 따로 보여 줍니다.`} 엔진 번역과 판정은 다른 페이지와 같은 방식입니다.</p>`
+    document.getElementById('lines').innerHTML=`<p class="sublead">${p.english.length!==p.official.length?`영어판은 대사 ${p.english.length}줄, 한국어판은 ${p.official.length}줄이라 영어 대사와 공식 번역을 따로 표시합니다.`:`영어판과 한국어판의 대사 수(${p.english.length}줄)는 같지만 한국어판의 말풍선 차례가 달라 영어 대사와 공식 번역을 따로 표시합니다.`} 엔진 번역과 판정은 다른 페이지와 같은 방식입니다.</p>`
       +`<h3>영어판 대사와 엔진 번역</h3><div class="lines">${p.english.map((en,k)=>enLine(en,k,engineRows(k))).join('')}</div>`
       +`<h3>공식 번역</h3><p class="sublead">번호는 한국어판의 읽는 차례라 그림의 주황 번호와 다릅니다. 판정 결과의 대사 번호는 이 목록의 번호입니다.</p><ol class="kolist">${p.official.map((ko,k)=>{const m=k+1;
-        return `<li class="kol" id="ko-${m}" data-ko="${m}"><div class="src"><span class="num ko" aria-hidden="true">${m}</span><p data-copy-skip>${esc(ko)}</p></div>${m===d.item?`<dl class="tr">${injected(k,m)}</dl>`:''}</li>`}).join('')}</ol>`;
+        return `<li class="kol" id="ko-${m}" data-ko="${m}"><div class="src"><span class="num ko" aria-hidden="true">${m}</span><p data-copy-skip>${esc(ko)}</p></div></li>`}).join('')}</ol>`;
   }else{
     document.getElementById('lines').innerHTML=`<div class="lines">${p.english.map((en,k)=>{const m=k+1;
-      return enLine(en,k,`<dt class="ref">공식 번역 ${q('ref','공식 번역')}</dt><dd class="ref" data-copy-skip>${esc(p.official[k])}</dd>`+(m===d.item?injected(k,m):'')+engineRows(k))}).join('')}</div>`;
+      return enLine(en,k,`<dt class="ref">공식 번역 ${q('ref','공식 번역')}</dt><dd class="ref" data-copy-skip>${esc(p.official[k])}</dd>`+engineRows(k))}).join('')}</div>`;
   }
   renderTable(s,p);
   requestAnimationFrame(spreadMarks);
