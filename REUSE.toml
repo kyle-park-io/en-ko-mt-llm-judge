@@ -10,7 +10,7 @@ SPDX-FileCopyrightText = "2026 Jungho Park"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
-path = ["README.md", "README.ko.md", "CITATION.cff", "model-decisions.md", "docs/**", "studies/**/results/**", "studies/**/*.md"]
+path = ["README.md", "README.ko.md", "CITATION.cff", "model-decisions.md", "en-ko-mt-llm-judge-technical-report.ko.pdf", "docs/**", "studies/**/results/**", "studies/**/*.md"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Jungho Park"
 SPDX-License-Identifier = "CC-BY-4.0"

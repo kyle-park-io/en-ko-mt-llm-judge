@@ -4,6 +4,10 @@
 
 This repository holds two studies that test whether English-to-Korean machine translation can be evaluated with an LLM judge, an LLM that marks translation errors. They cover Korean drafts of social posts from a translation pipeline that the author built and ran for the Korean team of Mantle (an Ethereum layer-2 network), and webcomic pages that have an official Korean edition and page art. The webcomic study was also measured again with the translation direction reversed, from Korean to English.
 
+- [Technical report (PDF, v1.0)](en-ko-mt-llm-judge-technical-report.ko.pdf): in Korean
+- [Results viewer](https://kyle-park-io.github.io/en-ko-mt-llm-judge/): figure, judge results and engine translations for each of the 120 webcomic pages
+- [Datasheet](docs/datasheet.md): where the data comes from and its licenses
+
 ## Main findings
 
 Whether the LLM judge can be used depended on the use. Run several times on the same day, it separated large differences between engines and pipeline steps and could put lines that contradict the art in front of a person first, but it could not be used to decide whether a single post needs human review.
@@ -18,8 +22,6 @@ The recommendation is to use the LLM judge, run several times on the same day, f
 <p align="center"><img src="docs/figures/same-day-pass-rate.svg" alt="Dot plot of the pass rate of each translation system in three same-day runs and in runs before 2026-12-08" width="644"></p>
 
 MQM pass rate of each translation system on the production social posts. Filled blue dots are the three runs of the same judge on 2026-12-08; hollow grey dots are judge runs before 2026-12-08. The figure labels are in Korean.
-
-The Korean technical report is [`docs/report.ko.pdf`](docs/report.ko.pdf) (v1.0, 2026-12-10).
 
 ## Terms
 
@@ -112,6 +114,7 @@ Source: [`ko-en/summary.md`](studies/comic-image-translation/results/ko-en/summa
 
 | Path | Description |
 | --- | --- |
+| `en-ko-mt-llm-judge-technical-report.ko.pdf` | Korean technical report PDF (v1.0) |
 | `docs/datasheet.md` | Where the evaluation data comes from, what it contains, how it was collected and its licenses |
 | `docs/sources.md` | The source term and the reference for its Korean rendering, for each term and table column name in the report (in Korean) |
 | `docs/figures/` | Result figures (SVG) |

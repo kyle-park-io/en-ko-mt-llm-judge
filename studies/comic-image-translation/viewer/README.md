@@ -33,8 +33,8 @@ uv run python studies/comic-image-translation/viewer/build_viewer.py --kr-img <�
 | `lettering_boxes.py` | 말풍선마다 그림 위 번호 자리와 마우스를 올렸을 때 보일 상자를 측정합니다 |
 | `test_lettering_boxes.py` | 번호 자리를 글자가 칠해진 자리와 SVG 글 영역 가운데 어디서 가져오는지 시험합니다 |
 | `index.html` | 화면 템플릿입니다. `data.js`의 `window.D5`를 읽습니다 |
-| `icons/`, `build_icons.mjs` | 파비콘과 앱 아이콘 여섯 파일입니다. 번역 기호를 오렌지 원 위에 흰색으로 둡니다 |
-| `third_party/material-symbols-translate.svg`, `third_party/material-symbols-LICENSE` | 아이콘 기호의 원본과 그 라이선스(Apache-2.0) 전문입니다 |
+| `icons/`, `build_icons.mjs` | 파비콘과 앱 아이콘 여섯 파일입니다. 한글과 라틴 문자를 함께 그린 기호(한a)를 오렌지 원 위에 흰색으로 둡니다 |
+| `third_party/material-symbols-language-korean-latin.svg`, `third_party/material-symbols-LICENSE` | 아이콘 기호의 원본과 그 라이선스(Apache-2.0) 전문입니다 |
 | `feedback-ledger.md` | 시안 회차마다 받은 지적과 그 지적이 화면에 반영됐는지 적은 대조표입니다 |
 | `../translate_why.py` | 오류를 넣은 이유의 영어 문장을 한국어로 옮겨 `../results/degradations-why-ko.json`에 씁니다 |
 
@@ -42,4 +42,4 @@ uv run python studies/comic-image-translation/viewer/build_viewer.py --kr-img <�
 
 - 페이지 그림, 공식 번역: Pepper&Carrot, David Revoy, CC BY 4.0. 한국어 번역 Jihoon Kim, Shikamaru "initbar" Yamamoto.
 - Inkscape: GPL-2.0-or-later. 상자를 측정하는 도구로 실행만 하고, 리포지토리와 만든 페이지에는 넣지 않습니다.
-- 아이콘 기호: Material Symbols `translate`(둥근 꼴, 굵기 600), Google, Apache-2.0([google/material-design-icons](https://github.com/google/material-design-icons)).
+- 아이콘 기호: Material Symbols `language_korean_latin`(둥근 꼴, 굵기 600), Google, Apache-2.0([google/material-design-icons](https://github.com/google/material-design-icons)).

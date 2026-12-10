@@ -1,7 +1,8 @@
 // Builds the result page's favicon and app icons (kyle-design-systems decision 0011: a product's own symbol on
 // {colors.primary}; Cobalt Trace rounded.control is 999px, so the favicon is a circle).
-// Symbol: Material Symbols "translate", rounded, weight 600 (Apache-2.0, google/material-design-icons,
-// third_party/material-symbols-translate.svg). Files follow Evil Martians, "How to Favicon" (2026-01-21).
+// Symbol: Material Symbols "language_korean_latin" (한a), rounded, weight 600 (Apache-2.0,
+// google/material-design-icons, third_party/material-symbols-language-korean-latin.svg). It replaced
+// "translate" (文A) on 2026-12-10: the page grades translation into Korean, and 文A names no language. Files follow Evil Martians, "How to Favicon" (2026-01-21).
 //   SHARP_PATH=~/code/kyle-server/node_modules/sharp node build-icons.mjs [primary hex]
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -11,7 +12,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const out = join(here, "icons"); mkdirSync(out, { recursive: true });
 const sharp = createRequire(import.meta.url)(process.env.SHARP_PATH);
 const primary = process.argv[2] || "#d23c00";
-const path = readFileSync(join(here, "third_party/material-symbols-translate.svg"), "utf8").match(/ d="([^"]+)"/)[1];
+const path = readFileSync(join(here, "third_party/material-symbols-language-korean-latin.svg"), "utf8").match(/ d="([^"]+)"/)[1];
 // size: symbol width in a 512 square. shape: circle for the favicon, full square for app icons (the OS masks them).
 function tile({ size, circle }) {
   const s = size / 960, t = 256 - size / 2;
