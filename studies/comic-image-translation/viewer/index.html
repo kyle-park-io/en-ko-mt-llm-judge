@@ -88,21 +88,21 @@ main .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40
 .fig figcaption{font-size:13px;color:var(--on-surface-3);margin-top:8px}
 .lens{position:absolute;left:calc(100% + 24px);top:0;width:min(440px,calc(100vw - 100% - 80px));aspect-ratio:1;border-radius:var(--r);background-repeat:no-repeat;box-shadow:var(--elevation-overlay);pointer-events:none;opacity:0;transition:opacity var(--motion);z-index:5;background-color:#fff}
 .lens.on{opacity:1}
-@media (hover:none),(max-width:900px){.lens{display:none}}
+@media (hover:none),(max-width:767.98px){.lens{display:none}}
 
 h2{font-size:20px;font-weight:700;margin:0 0 8px;display:flex;align-items:center;gap:6px}
 .lead{margin:0 0 12px;font-size:15px;color:var(--on-surface-3);max-width:40em}
 .tr.pair{padding-left:0;margin:0 0 16px}
 .sitehead .wrap{padding-top:24px;padding-bottom:24px}
 .pagehead h2{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin:0 0 6px;font-weight:700}
-@media (max-width:640px){.pagehead h2{font-size:24px}}
+@media (max-width:767.98px){.pagehead h2{font-size:24px}}
 .sitehead h1{margin:0;font-size:44px;line-height:1.2;font-weight:700;letter-spacing:-.02em}
 .sitehead .lede{margin:22px 0 0;font-size:19px;line-height:1.6;color:var(--on-surface-3);max-width:40em}
 .sitehead .lede+.lede{margin-top:12px}
-@media (max-width:640px){.sitehead h1{font-size:32px}.sitehead .lede{margin-top:26px;font-size:18px}}
+@media (max-width:767.98px){.sitehead h1{font-size:32px}.sitehead .lede{margin-top:26px;font-size:18px}}
 .overall{margin-top:20px;border-collapse:collapse;font-size:15px;width:100%}
 .overall thead th.n{width:13em}
-@media (max-width:640px){.overall thead th.n{width:auto;white-space:normal}}
+@media (max-width:767.98px){.overall thead th.n{width:auto;white-space:normal}}
 .overall caption{text-align:left;font-weight:600;font-size:15px;padding-bottom:8px}
 .overall th,.overall td{padding:10px 12px;border-bottom:1px solid var(--neutral-6);text-align:left;vertical-align:baseline}
 .overall thead th{font-size:14px;font-weight:600;color:var(--on-surface-3);border-bottom:1.5px solid var(--on-surface)}
@@ -129,10 +129,10 @@ h3.sub{font-size:17px;font-weight:700;margin:32px 0 0}
 .sev-meter i.off{background:var(--neutral-6)}
 .sev-note{margin:8px 0 0;font-size:13px;color:var(--on-surface-3);display:flex;align-items:center;gap:8px}
 .sev-key{display:inline-block;width:3px;height:14px;background:var(--primary)}
-@media (max-width:640px){.sev li{grid-template-columns:28px minmax(0,1fr);row-gap:0}.sev li span:last-child{grid-column:2}}
+@media (max-width:767.98px){.sev li{grid-template-columns:28px minmax(0,1fr);row-gap:0}.sev li span:last-child{grid-column:2}}
 .sev-lead{margin:20px 0 0;font-size:15px;line-height:1.6;color:var(--on-surface-3);max-width:40em}
 .method{margin:20px 0 0;font-size:15px;line-height:1.6;color:var(--on-surface-3);max-width:40em}
-@media (max-width:640px){.overall{font-size:14px}.overall th,.overall td{padding:8px 6px}.overall td.n{font-size:15px}}
+@media (max-width:767.98px){.overall{font-size:14px}.overall th,.overall td{padding:8px 6px}.overall td.n{font-size:15px}}
 .kdef{display:block;font-size:13px;color:var(--on-surface-3)}
 section+section{margin-top:48px;padding-top:28px;border-top:1px solid var(--on-surface);position:relative}
 section[aria-labelledby="h-scores"]{margin-top:32px;padding-top:32px;border-top-color:var(--neutral-6)}
@@ -243,7 +243,7 @@ footer .wrap{padding-top:24px;padding-bottom:40px;display:grid;gap:6px}
 footer p{margin:0}
 footer p{display:grid;grid-template-columns:9.5em minmax(0,1fr);column-gap:12px}
 footer .lbl{color:var(--on-surface-3)}
-@media (max-width:480px){footer p{grid-template-columns:1fr}footer p+p{margin-top:6px}}
+@media (max-width:767.98px){footer p{grid-template-columns:1fr}footer p+p{margin-top:6px}}
 
 /* Full-screen view */
 dialog.full{border:0;padding:0;max-width:100vw;max-height:100vh;width:100vw;height:100vh;background:#000}
@@ -257,7 +257,7 @@ dialog.full::backdrop{background:#000}
 .full-scroll.zoomed{display:block}
 .full-scroll.zoomed img{max-width:none;max-height:none;width:200%}
 
-@media (max-width:760px){
+@media (max-width:767.98px){
   main .wrap{grid-template-columns:1fr;gap:28px;padding-top:20px}
   .fig{position:static}
   .facts .mid{display:flex;margin-left:0;margin-top:2px}
