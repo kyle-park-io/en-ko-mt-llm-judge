@@ -14,7 +14,7 @@ Reads (results and cases are in git; page lettering and images are git-ignored, 
   results/translation-scores.csv, results/translations/<engine>/<page>.json, results/degradations-why-ko.json
   .work/comic/svg/<episode>/{en,kr}/<page>.svg, .work/comic/img/<episode>/<page>.jpg
   --kr-img <dir>/<episode>/<page>.jpg: Korean page images for the ink boxes; without them pins use the SVG text region
-Writes <out>/index.html, data.js, img/, thumb/, icons/, third_party/ (default .work/d5-site, git-ignored).
+Writes <out>/index.html, social-card.jpg, data.js, img/, thumb/, icons/, third_party/ (default .work/d5-site, git-ignored).
 
 Usage: uv run python studies/comic-image-translation/viewer/build_viewer.py [--out .work/d5-site] [--comic .work/comic]
        [--kr-img DIR]
@@ -103,7 +103,8 @@ def build(out: Path, comic: Path, kr_img: Path | None, only: list[str] | None) -
             "judge": JUDGE[2], "judge_prompt": JUDGE[3]}
     (out / "data.js").write_text("window.D5=" + json.dumps({"meta": meta, "pages": pages}, ensure_ascii=False) + ";\n",
                                  encoding="utf-8")
-    shutil.copy(HERE / "index.html", out / "index.html")
+    for name in ("index.html", "social-card.jpg"):
+        shutil.copy(HERE / name, out / name)
     for d in ("icons", "third_party"):
         shutil.copytree(HERE / d, out / d, dirs_exist_ok=True)
     return {"pages": len(pages), "pins": dict(report), "unpaired": len(unpaired)}

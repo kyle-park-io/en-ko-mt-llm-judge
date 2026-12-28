@@ -34,6 +34,12 @@ SPDX-FileCopyrightText = "2026 Jungho Park"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
+path = "studies/comic-image-translation/viewer/social-card.jpg"
+precedence = "aggregate"
+SPDX-FileCopyrightText = ["David Revoy (Pepper&Carrot episode 3 page 1, cropped)", "2026 Jungho Park"]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = ["studies/comic-image-translation/viewer/icons/**", "studies/comic-image-translation/viewer/third_party/**"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = ["Google LLC (Material Symbols, https://github.com/google/material-design-icons)", "2026 Jungho Park"]
